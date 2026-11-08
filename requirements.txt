@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+pyyaml
+openpyxl
+pydantic
+streamlit
+fastapi
+pytest

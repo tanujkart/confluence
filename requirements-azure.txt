@@ -1,0 +1,5 @@
+# Runtime only. Dev/test tools stay in requirements.txt.
+streamlit>=1.40
+scikit-learn>=1.4
+numpy>=1.26
+pyyaml>=6
