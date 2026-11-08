@@ -1,0 +1,14 @@
+code: DEQ
+name: NC Department of Environmental Quality
+plan_file: data/plans_raw/deq/deq.txt
+plan: "DEQ Strategic Plan 2025-2029, deq.nc.gov/deq-strategic-plan"
+items:
+  - {id: g2-resilience, source: "Goal 2", text: "Engage with policy makers, state agencies, local governments, and community leaders to support and accelerate the long-term recovery of communities devastated by Hurricane Helene and other natural disasters, and lead state efforts to strengthen communities’ resiliency to future disasters."}
+  - {id: o2c-flood-blueprint, source: "Objective 2.C", text: "Support planning, evaluation, and implementation of community flood resilience strategies using the North Carolina Flood Resiliency Blueprint."}
+  - {id: s2d2-hazards, source: "Strategy 2.D.2", text: "Identify, plan, and implement programs that aim to reduce the impacts of natural hazards, such as flooding, landslides, dam breaches, and other actions."}
+  - {id: s4d1-helene-funding, source: "Strategy 4.D.1", text: "Develop and communicate funding programs and plans to address Hurricane Helene recovery."}
+  - {id: s1a2-water-infra, source: "Strategy 1.A.2", text: "Invest state and federal water infrastructure funding in intentional and eﬃcient ways to make sure drinking water and wastewater projects serve communities with the greatest need."}
+  - {id: g3-pfas, source: "Goal 3", text: "Protect North Carolina's people and natural resources from exposure to PFAS and other forever chemicals, using a transparent, collaborative, and science-based decision-making process."}
+  - {id: s1c1-brownfields, source: "Strategy 1.C.1", text: "Expand the use of the Brownfields Program to stimulate safe redevelopment of contaminated sites"}
+  - {id: s1d2-watershed, source: "Strategy 1.D.2", text: "Maintain watershed restoration plans to protect, restore, or replicate natural habitats and hydrology through nature-based solutions."}
+  - {id: s1c4-dams, source: "Strategy 1.C.4", text: "Inspect dams at the required frequency and take necessary and proactive actions to ensure protection of public safety."}

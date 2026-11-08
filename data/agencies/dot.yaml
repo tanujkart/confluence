@@ -1,0 +1,17 @@
+code: DOT
+name: NC Department of Transportation
+plan_file: data/plans_raw/dot/dot.txt
+plan: "NCDOT Strategic Plan 2025-2029 (September 2025), osbm.nc.gov/strategic-plan-dot/download?attachment"
+items:
+  - {id: mission, source: "Mission", text: "Connecting people, products and places safely and efficiently with customer focus, accountability, and environmental sensitivity to enhance the economy and vitality of North Carolina."}
+  - {id: vision, source: "Vision", text: "To provide a safe and efficient transportation system that works well for everyone."}
+  - {id: g1-helene-recovery, source: "Goal 1 / Priority Question 7", text: "As of July 2025, 97% of damaged roads have reopened, and over 460 bridges and over 1,300 large and small culverts have been repaired."}
+  - {id: g1-emergency-recovery, source: "Priority Question 7", text: "NCDOT is responsible for recovering the transportation network as efficiently as possible after emergencies."}
+  - {id: g2-pavement, source: "Goal 3 / Operate and Maintain Our System", text: "NCDOT performs road condition surveys to identify roads in greatest need of resurfacing and to help maintain roads throughout their lifecycle."}
+  - {id: g2-bridges, source: "Goal 3 / Operate and Maintain Our System", text: "To achieve this goal, the department uses a data-driven strategy to improve the overall condition of all bridges in North Carolina by focusing taxpayer dollars where they're needed most."}
+  - {id: pq10-broadband, source: "Priority Question 10", text: "Initiatives focused on modernizing infrastructure and implementing foundational technologies, such as broadband, to support future technologies like connected and autonomous vehicles."}
+  - {id: pq10-drones, source: "Priority Question 10", text: "Implementation of a USDOT SMART Grant (RESPOND) to install drone-in-a-box solutions for UAS disaster response and infrastructure inspections."}
+  - {id: pq10-shuttles, source: "Priority Question 10", text: "Testing the shuttles at two university campuses, a recreational public lands site, and a municipal park in ﬁxed-route, circulator services on short routes that offered ﬁrst and last mile connections."}
+  - {id: pq10-traffic-monitoring, source: "Priority Question 10", text: "Using various technologies such as dashcams and drones to monitor traffic ﬂow and respond to events in areas without traditional surveillance."}
+  - {id: pq10-emergency-alerts, source: "Priority Question 10", text: "Using different communication methods, such as Wireless Emergency Alerts (WEA) and connected vehicle technology, to keep the public informed during emergencies and special events."}
+  - {id: pq9-federal-grants, source: "Priority Question 9", text: "The Federal Grants Committee will continue to identify eligible projects for competitive grant awards."}

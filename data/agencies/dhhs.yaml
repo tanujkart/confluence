@@ -1,0 +1,16 @@
+code: DHHS
+name: NC Department of Health and Human Services
+plan_file: data/plans_raw/dhhs/dhhs.txt
+plan: "NCDHHS Strategic Plan 2026-2030, https://www.ncdhhs.gov/strategic-plan-2026-2030/open"
+items:
+  - {id: p1-core-services, source: "Priority 1", text: "Support timely and coordinated implementation of NC Medicaid, the Supplemental Nutrition Assistance Program (SNAP) and child welfare and child care services, with a focus on maintaining access, minimizing disruption for beneﬁciaries, and supporting state and county DSS partners."}
+  - {id: p2-rural-health, source: "Priority 2", text: "Strengthen and sustain programs, including the Rural Health Transformation Program, that enable rural communities to thrive, leveraging full federal investments and prioritizing stakeholder engagement."}
+  - {id: p3-crisis-care, source: "Priority 3", text: "Improve North Carolina’s behavioral health crisis system to better support individuals with mental health needs, including those who are justice-involved."}
+  - {id: p4-affordable-care, source: "Priority 4", text: "Advance health care affordability and access by leveraging the Department’s expertise, engaging partners, and proposing innovative solutions that lower costs and expand access to high-quality services."}
+  - {id: o1-1-access-settings, source: "Objective 1.1", text: "Maintain access to health and human services in traditional and non-traditional settings to meet North Carolinians where they are."}
+  - {id: o1-2-barriers, source: "Objective 1.2", text: "Mitigate the social, cultural and literacy barriers that prevent North Carolinians from accessing health and human services."}
+  - {id: o2-2-bh-idd, source: "Objective 2.2", text: "Simplify the processes for families and individuals to navigate mental health, substance use disorder, intellectual/ developmental disability (I/DD) and traumatic brain injury (TBI) systems and services."}
+  - {id: o2-3-food, source: "Objective 2.3", text: "Improve systems that address non-medical drivers of health such as access to healthy food."}
+  - {id: o3-4-rural-delivery, source: "Objective 3.4", text: "Promote a sustainable rural health delivery system that improves health outcomes for all North Carolinians."}
+  - {id: o4-1-pathways, source: "Objective 4.1", text: "Develop and strengthen career pathways that address critical service gaps in health and human services workforces."}
+  - {id: o4-3-employment, source: "Objective 4.3", text: "Support individuals with employment barriers to obtain work, build ﬁnancial security, increase independence, and strengthen social capital."}

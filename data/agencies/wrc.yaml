@@ -1,0 +1,16 @@
+code: WRC
+name: NC Wildlife Resources Commission
+plan_file: data/plans_raw/wrc/wrc.txt
+plan: "NCWRC Strategic Plan 2026-2035, https://www.ncwildlife.gov/ncwrc-strategic-plan-2026-2035/open"
+items:
+  - {id: g1-access-safe, source: "Goal 1", text: "Provide access and opportunity for safe and readily available participation in hunting, fishing, trapping, boating and other wildlife-related activities."}
+  - {id: s1-1-public-access, source: "Goal 1, Strategy 1", text: "Increase public access to lands and waterways to expand opportunities for all wildlife-associated recreation."}
+  - {id: s1-2-all-individuals, source: "Goal 1, Strategy 2", text: "Maintain and expand opportunities for participation by all individuals."}
+  - {id: s1-3-partner-access, source: "Goal 1, Strategy 3", text: "Partner with other agencies and organizations to promote and expand access and opportunities."}
+  - {id: s1-4-regulations, source: "Goal 1, Strategy 4", text: "Develop, promote, and enforce regulations."}
+  - {id: g2-conserve, source: "Goal 2", text: "Conserve, manage, and enhance fish and wildlife resources and their habitats to benefit the resources and the public."}
+  - {id: s2-1-swap, source: "Goal 2, Strategy 1", text: "Promote and implement the NC Wildlife Action Plan."}
+  - {id: s2-2-science, source: "Goal 2, Strategy 2", text: "Use the best available science to manage fish, wildlife, and habitat resources."}
+  - {id: s2-3-habitat, source: "Goal 2, Strategy 3", text: "Protect habitat through land acquisition, conservation, and management."}
+  - {id: s3-1-safe-waterways, source: "Goal 3, Strategy 1", text: "Provide a safe environment where the public can enjoy the state’s resources and waterways."}
+  - {id: s3-4-adapt-services, source: "Goal 3, Strategy 4", text: "Adapt and innovate agency services to accommodate evolving public and resource needs."}

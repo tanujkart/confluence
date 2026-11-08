@@ -1,0 +1,13 @@
+# NC Emergency Management is a DPS division; this profile uses only NCEM items plus the DPS disaster-readiness priority question.
+code: NCEM
+name: NC Emergency Management (Dept. of Public Safety)
+plan_file: data/plans_raw/dps/dps.txt
+plan: "DPS Strategic Plan 2025-2029 (revised July 15, 2026), osbm.nc.gov/documents/files/strategic-plan-dps"
+items:
+  - {id: pq3-readiness, source: "DPS Priority Question 3, p.4", text: "How can DPS adapt to an evolving threat landscape amid changing federal assistance to ensure statewide readiness for all communities?"}
+  - {id: ncem-3-3-1-passthrough, source: "3.3 NCEM.1, p.12", text: "Secure an increase in appropriated funding for positions and operations to enhance passthrough funds to County Emergency Management Organizations."}
+  - {id: ncem-3-3-3-eop, source: "3.3 NCEM.3, p.13", text: "Revise the State Emergency Operations Plan based on the TS Helene After Action Report recommendations to implement lessons learned."}
+  - {id: ncem-3-3-5-comms, source: "3.3 NCEM.5, p.13", text: "Evaluate and implement a deployable communications support package to supplement local government communications connectivity during catastrophic disasters."}
+  - {id: ncem-3-3-6-sparta, source: "3.3 NCEM.6, p.13", text: "Implement efficiency measures within the NC SPARTA Disaster Information Management System to improve service delivery and reporting during disasters."}
+  - {id: ncem-3-3-4-resource, source: "3.3 NCEM.4, p.13", text: "Evaluate and implement a Resource Management System to provide situational awareness of State Emergency Response Team (SERT) Partners during deployments."}
+  - {id: ncem-3-3-10-mitigation, source: "3.3 NCEM.10, p.13", text: "Align anticipated resource needs in Recovery and Mitigation to meet the anticipated needs from Tropical Storm Helene programs."}

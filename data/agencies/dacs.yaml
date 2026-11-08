@@ -1,0 +1,15 @@
+# Every `text` is a VERBATIM excerpt of the plan (checked by tests/test_plans.py against data/plans_raw).
+code: DACS
+name: NC Department of Agriculture and Consumer Services
+plan_file: data/plans_raw/dacs/dacs.txt
+plan: "NCDA&CS Strategic Plan 2025-2029 (July 2025), osbm.nc.gov/documents/files/strategic-plan-dacs"
+items:
+  - {id: g1-ag-services, source: "Goal 1, p.5", text: "To provide services to promote and enhance the production, marketing, and distribution of safe and healthy agricultural products and to ensure the sound stewardship of farmland and natural resources for all North Carolina citizens."}
+  - {id: g2-forest, source: "Goal 2, p.9", text: "To protect, manage and promote forest resources for the citizens of North Carolina."}
+  - {id: g2-wildfire, source: "Measure 2.1.1, p.9", text: "Protect more forest land from wildfires by reducing acres impacted per wildfire"}
+  - {id: g3-regulatory, source: "Goal 3, p.14", text: "To protect the public health, safety and welfare of North Carolina through food safety initiatives; monitor, protect and maintain animal health; and preserve environmental quality by monitoring and managing risk for those activities associated with production and marketing of agricultural products in NC"}
+  - {id: g4-enterprise, source: "Goal 4, p.17", text: "To promote NC agriculture and agribusiness by creating positive entertainment and educational experience as well as fostering economic opportunities through the management and operation of available state facilities."}
+  - {id: pq2-farmland, source: "Priority Question 2, p.21", text: "How can North Carolina improve and enhance farmland preservation efforts and what additional financial resources may be available to facilitate these efforts?"}
+  - {id: pq3-helene, source: "Priority Question 3, p.21", text: "How can North Carolina farms and forests recover from economic devastation from numerous natural disasters in 2024 and what can be done to minimize impacts from future events?"}
+  - {id: pq4-strap, source: "Priority Question 4, p.21", text: "how can the Streamflow Rehabilitation Assistance Program (StRAP) be funded and leveraged to protect and restore the integrity of additional drainage infrastructure of North Carolina waterways?"}
+  - {id: pq5-research-stations, source: "Priority Question 5, p.21", text: "What investments are needed to ensure that the NC Research Station system is equipped to be the platform that is essential to evaluating new crop varieties and animal husbandry practices, exploring emerging crop opportunities for farmers, best practices for managing forest resources"}

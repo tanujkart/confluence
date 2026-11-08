@@ -1,0 +1,16 @@
+code: COMMERCE
+name: NC Department of Commerce
+plan_file: data/plans_raw/commerce/commerce.txt
+plan: "NC Department of Commerce Strategic Plan 2021-2023, https://osbm.nc.gov/documents/files/strategic-plan-doc/download"
+items:
+  - {id: o14-rural-infra, source: "Objective 1.4", text: "Invest in rural infrastructure and communities for future economic growth through targeted incentives"}
+  - {id: m141-rural-programs, source: "Milestone 1.4.1", text: "Targeted programs provide grants, technical assistance, capacity building and economic development support that help increase competitiveness and enhance the quality of life in rural communities, including towns, counties or other local units of government."}
+  - {id: o15-wioa, source: "Objective 1.5", text: "Support the employment and development of the state’s workforce through Workforce Innovation and Opportunity (WIOA) programs"}
+  - {id: o13-distressed, source: "Objective 1.3", text: "Help grow businesses and jobs in distressed regions of the state through targeted incentives."}
+  - {id: o11-recruit, source: "Objective 1.1", text: "Recruit new companies to the state through targeted incentives"}
+  - {id: o12-existing, source: "Objective 1.2", text: "Help existing businesses grow through targeted incentives"}
+  - {id: m124-sbir, source: "Milestone 1.2.4", text: "The One NC Small Business Program awards matching grants to NC small businesses that have been awarded a highly competitive federal Phase I Small Business Innovation Research (SBIR) Program or Small Business Technology Transfer (STTR) award."}
+  - {id: p2-workforce, source: "Strategic Priority 2", text: "Workforce Development- understand immediate and future workforce needs to build world class talent for the jobs of today and tomorrow"}
+  - {id: o23-unemployed, source: "Objective 2.3", text: "Efficiently serve the unemployed and other jobseekers"}
+  - {id: pot-innovation-aide, source: "Potential Initiatives", text: "Commerce has identified a need to intentionally target rural and economically distressed communities in the state to aid them in growing globally competitive industries."}
+  - {id: o16-tourism, source: "Objective 1.6", text: "Grow tourism and awareness of the State of North Carolina"}
