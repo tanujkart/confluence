@@ -1,0 +1,169 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{lmodern,microtype,booktabs,tabularx,enumitem,hyperref,xcolor,tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\definecolor{conf}{HTML}{0B2A6F}
+\hypersetup{colorlinks=true,urlcolor=blue!60!black,linkcolor=conf}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\usepackage{titlesec}
+\titleformat{\section}{\Large\bfseries\color{conf}}{\thesection}{0.6em}{}
+\titleformat{\subsection}{\large\bfseries}{\thesubsection}{0.6em}{}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\begin{document}
+\begin{center}
+{\Huge\bfseries\color{conf} Confluence: A Work Journal}\\[6pt]
+{\Large Field Notes and Generative AI Disclosure}\\[10pt]
+Matching Federal Grants to Nine N.C. State Agencies\\[10pt]
+Tanuj Karthikeyan and Ophir Avsian (Team OverTime)\\[4pt]
+UNC Solve-a-thon Final Round\\ November 2026
+\end{center}
+
+\section{How We Understood the User}
+We wrote down who the user is and what a good match means to them before touching the data, and we kept that rule: the criteria come first, and we do not bend them to fit the grants we find. The user is the \emph{grants lead} at a North Carolina state agency, the person who decides which federal grants deserve staff time. We started with one such person, at the Department of Agriculture and Consumer Services (DACS), and the tool now serves nine agencies.
+
+\textbf{Five criteria.} A grant is useful only if it is \emph{eligible}, \emph{fits a priority} of the agency, has \emph{low barriers}, has a \emph{workable deadline}, and is \emph{worth the money}. Only eligibility is pass or fail. Barriers (a required match, a multi-state team, a prerequisite) are flagged and shown first, not hidden. Closed grants are removed and forecasts are kept and labeled. The award ceiling is shown but never picks the list, and no count is forced: if two grants clear the bar, the user sees two.
+
+\textbf{What the brief taught us about the user.} We grouped what a grants lead needs into five categories (Table~\ref{tab:needs}). Three things in the brief changed our picture of the user:
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{They are not one person.} Several agencies chase the same grant without knowing it, so the tool needed claims, a suggested lead, and a duplicate-effort warning.
+\item \emph{There is no joint application.} The brief invited a ``joint application'' view. The STAMP explanation we were given says OSBM's State Technical Assistance and Match Program has no joint-agency process and covers only BIL, CHIPS and IRA funding. We rebuilt that feature as \emph{co-routing}: a lead agency, partner agencies, and a note. Each agency still files its own request.
+\item \emph{Reporting is part of the job.} Every application must be reported to OSBM on a 31-line Notification of Grant Application/Awards. We pre-fill the lines the data can supply, leave the contact and budget lines blank for a person, check formats (dates as MM/DD/YY, five-digit budget, six-digit fund), and never send anything.
+\end{itemize}
+
+\begin{table}[h]\centering\small
+\begin{tabularx}{\textwidth}{l Y Y}
+\toprule
+Category & What the user needs & Where it shows up in Confluence \\
+\midrule
+Accuracy & Only grants the agency can win, nothing assumed & Eligibility gates; blockers found and quoted; missing facts flagged \\
+Ease of access & One screen, no training & One page, plain language, one-line rationale per grant \\
+Trust & Evidence for every match; a person decides & Quotes from the grant and the agency plan; Apply or Confirm rules \\
+Timeliness & Know what closes soon & Alerts at 30, 14, 7, 3 and 1 days; forecasts labeled plan-ahead \\
+Coordination & See who else is applying & Claims, lead and partner agencies, OSBM draft \\
+\bottomrule
+\end{tabularx}
+\caption{The five needs we designed against.}\label{tab:needs}
+\end{table}
+
+\section{How the Solution Developed}
+\begin{table}[h]\centering\small
+\begin{tabularx}{\textwidth}{l Y Y}
+\toprule
+Stage & What we did & What it taught us \\
+\midrule
+Ground truth & Asked: is there a public record of what agencies won? Used USAspending.gov awards and Simpler.Grants.gov history & Only wins are public, so precision is a lower bound \\
+Validation & Tuned on 2022--23, tested on 2024--25 grants against later awards & Recall was only about half for the first three agencies \\
+Precision work & Award-history gate, research filter, funding-category prior & Cut surfaced grants with no loss of recall \\
+Rationale & Brought back the one-line reason and five criteria, with Apply or Confirm rules & Every clause must come from a real field \\
+Deployment & Azure App Service & Every deploy must be a clean one, or the server can keep serving an old copy \\
+Scale-out & Six more agencies, one profile template & Plans range from rich to one-liners (Section~\ref{sec:evidence}) \\
+\bottomrule
+\end{tabularx}
+\caption{How the solution developed.}
+\end{table}
+
+\textbf{Decisions and the reason for each.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{Relevance and verification are separate.} A missing requirement never hides a good match, but it is always shown. A grant can be recommended and still say ``Confirm rules''.
+\item \emph{Every plan quote must appear word for word in the source PDF.} A test enforces it for all nine agencies, so evidence cannot drift from the plan.
+\item \emph{We do not tune on the test years.} Thresholds were fixed on 2022--23 and reported on 2024--25. We also write down the cutoffs we set by eye (the award-description resemblance cutoff of 0.10).
+\item \emph{We report the lower bound, not a flattering number.} A teammate asked whether we could say the model ``caught all of the ones we won.'' It did not (Table~\ref{tab:results}), so we did not say it.
+\item \emph{Nothing is sent.} The tool drafts the OSBM notice and a person sends it.
+\end{itemize}
+
+\begin{center}
+\begin{tikzpicture}[node distance=7mm,every node/.style={draw,rounded corners,align=center,fill=blue!6,minimum height=9mm,font=\small}]
+\node (a) {Open grants\\(live feed)};
+\node (b) [right=of a] {Eligibility\\and blockers};
+\node (c) [right=of b] {Match to plan,\\needs, awards};
+\node (d) [right=of c] {Five criteria,\\one-line reason};
+\node (e) [right=of d] {Claim, alert,\\OSBM draft};
+\foreach \x/\y in {a/b,b/c,c/d,d/e} \draw[-{Stealth}] (\x) -- (\y);
+\end{tikzpicture}\\[2pt]
+{\small Figure 1: The pipeline. Figure created by the authors using TikZ.}
+\end{center}
+
+\section{What We Learned and Changed}\label{sec:evidence}
+We replayed 2024 and 2025 as if live for each agency, using only what was known before each grant closed, and compared against federal awards each agency actually won. Table~\ref{tab:results} shows the result for all nine agencies.
+
+\begin{table}[h]\centering\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Agency & Later wins & Flagged & Surfaced & Precision $\geq$ & vs.\ random & Strict check \\
+\midrule
+COMMERCE\textsuperscript{*} & 3 & 1 & 6 & 17\% & 93x & 2 of 2 \\
+DACS & 19 & 10 & 60 & 17\% & 15x & 6 of 7 \\
+DEQ & 11 & 6 & 27 & 22\% & 34x & 15 of 17 \\
+DHHS & 21 & 17 & 100 & 17\% & 14x & 3 of 4 \\
+DNCR & 17 & 13 & 51 & 25\% & 25x & 1 of 2 \\
+DOT & 13 & 6 & 16 & 38\% & 48x & 2 of 3 \\
+DPI\textsuperscript{*} & 2 & 2 & 40 & 5\% & 42x & 0 of 0 \\
+NCEM & 9 & 6 & 22 & 27\% & 51x & 10 of 12 \\
+WRC & 8 & 6 & 42 & 14\% & 30x & 11 of 13 \\
+\midrule
+All nine & 103 & 67 & & & & 50 of 60 \\
+\bottomrule
+\end{tabular}
+\caption{2024--25 replay. ``Strict check'' counts only awards that name the exact funding opportunity.
+\textsuperscript{*}Too few wins to read anything into.}\label{tab:results}
+\end{table}
+
+\textbf{What this does and does not show.} Of 103 later wins, the tool flagged 67 before they were awarded; on the strict check it flagged 50 of 60. It missed 36, so recall is well short of complete. Precision looks low because only wins are public: a grant an agency applied for and lost, or applied for and we cannot see, counts against us. Samples are small (two to 21 wins per agency), and DPI and Commerce have too few to say anything. The six new agencies were onboarded last and received the least tuning; DOT and DHHS plans are mostly one-line goals and performance tables, and Commerce's only published plan covers 2021--23.
+
+\textbf{The good parts, in plain English.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \emph{It finds real winners early.} We pretended it was the start of 2024 and asked the tool what to apply for. Of the '''+str(tw)+r''' grants these agencies later won, it had already pointed to '''+str(tc)+r''' before the awards were made. Nobody had to guess after the fact.
+\item \emph{It beats guessing by a lot.} If you picked grants at random, you would almost never land on a winner. For most agencies the tool's picks were roughly 15 to 50 times more likely to be a winner than a random pick.
+\item \emph{The strictest test still passes.} The hardest check only counts awards that name the exact grant announcement. There the tool flagged '''+f"{sc} of {sw}"+r'''.
+\item \emph{The low precision number is not as bad as it looks.} We can only see the grants an agency \emph{won}. A grant that was a good idea but lost, or was never applied for, shows up as a ``wrong'' pick even though it was a fair suggestion. So the real figure is higher than the one we print.
+\item \emph{It explains itself.} Each pick comes with one plain sentence, the exact words from the grant and the agency's plan, and a clear label: ``Apply'' or ``Confirm rules.'' A person can see why, and check, in seconds.
+\item \emph{It got cleaner without getting blinder.} Every fix we made below removed bad suggestions without losing any of the winners we had already found.
+\item \emph{It tells you about gaps instead of hiding them.} When a grant's rules are missing, the tool says so and sends the person to the notice.
+\end{itemize}
+
+\textbf{Things the data taught us that we changed.}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item A sentence in the DACS plan about a data limitation was being read as a goal and put an irrelevant CDC grant at the top of the list. We removed it. No metric moved.
+\item Matching on the award \emph{program} credited off-topic grants (a broad FDA research program). We added a resemblance check between the grant and the award description, and built a second, stricter answer key from exact funding-opportunity numbers.
+\item Agencies only ever win in some funding categories. A prior learned from 2022--23 wins only now blocks text-only matches in categories an agency never won in. It cut surfaced grants from 126 to 110 on the first three agencies with the same recall.
+\item Staff vote good or bad with a reason, and the ranking adjusts. With simulated votes (not real staff), precision on held-out years rose from 7\% to 18\% after 230 votes. This is a test of the mechanism, not evidence about real users.
+\item Staff can add a grant the feed missed. It is saved, matched like any other, and counted as something the feed did not show.
+\end{itemize}
+
+\textbf{The largest remaining gap.} The feed gives grant \emph{summaries}, not the full documents, so many results say ``eligibility text missing from the source.'' Reading full documents is the next step, and it is what the brief calls the tiny buried requirement.
+
+\section{Use of Generative AI}\label{sec:ai}
+\subsection{Tools}
+\begin{itemize}[leftmargin=*,itemsep=2pt]
+\item \textbf{Claude (Anthropic)}, used through Claude Code in the terminal (Claude Sonnet 5.5), to write, test and debug the Python code and the Streamlit app, build the evaluation, and deploy to Azure.
+\item \textbf{Claude sub-agents} in Claude Code: six ran in parallel to find each new agency's strategic plan, extract its text, draft the verbatim-quote profile, and find its recipient name in USAspending.gov. We checked their output with the quote test.
+\item \textbf{Not generative AI:} Simpler.Grants.gov and USAspending.gov APIs for data, scikit-learn TF-IDF for text matching (nothing was trained), and the Azure CLI.
+\end{itemize}
+
+\subsection{Where the AI was wrong, and how we caught it}
+\textbf{Error 1: ``rail'' matched inside ``trial.''}\\
+\emph{What happened.} Claude's first version of the text matching checked whether a keyword appeared anywhere inside the text, even in the middle of a longer word. We used the word ``rail'' to find transportation grants, and ``rail'' is hidden inside ``trial.'' So clinical-trial awards were counted as rail and transportation grants. The same shortcut would equally let ``art'' match ``smart'' or ``oil'' match ``soil.''\\
+\emph{Why it was dangerous.} The error was invisible in the output. The counts looked reasonable, the grants were real, and nothing crashed. It inflated how many transportation grants existed, which in turn would have made a transportation agency look like it had more to apply for than it did.\\
+\emph{How we caught it.} Not from a number. Someone read the actual rows behind the count and noticed that the ``rail'' grants were about clinical trials.\\
+\emph{What we changed.} Matching now works on whole words only, reduced to a common stem, so ``trial'' no longer contains ``rail.'' We wrote a regression test that fails if a clinical-trial grant ever matches a rail priority again, so the mistake cannot come back unnoticed.
+
+\textbf{Error 2: off-topic grants passed a test that looked fine.}\\
+\emph{What happened.} We gave each agency credit for ``track record'': if an agency had won money under a federal program before, new grants under the same program were recommended. Claude built this and its test, and the test said it worked. But a federal program can be enormous. The FDA research program, for example, covers many unrelated grants, so winning one grant under it made dozens of unrelated ones look relevant.\\
+\emph{Why the test missed it.} Our answer key had the same blind spot. It counted a recommendation as correct if the agency later won \emph{anything} under the same program, even a different, unrelated grant. So an off-topic recommendation was scored as a success. The metric flattered the bug.\\
+\emph{How we caught it.} We stopped trusting the score and read the live recommendations one by one. Several were plainly wrong for the agency. That is also how we found research grants slipping through (for example, a ``clinical trials network'' notice and grant numbers that begin with the letters used for research awards), which we then filtered out.\\
+\emph{What we changed.} First, a recommendation based on track record must now also resemble the \emph{description} of what the agency actually won, not just share a program number. We set that cutoff (0.10) by eye on twelve live grants and then checked it against the stricter test below, and we say so because it is a judgment call. Second, we built a second, stricter answer key that counts only awards whose recipient-reported funding announcement number matches a specific grant in our data. It is sparse, because many awards do not report a number, but it does not depend on program numbers, so it cannot be fooled the same way. That is the ``strict check'' in Table~\ref{tab:results}.
+
+\subsection{What was our decision}
+The five criteria, the choice to start with DACS and then add the other agencies, the rule that no count is forced, the decision not to claim more than the data shows, and the call on which results to trust were ours. Claude wrote the code and ran the experiments we directed. We read the outputs, ran the tests, and decided what to keep.
+
+\section{Reproducibility and Limits}
+\textbf{Reproducibility.} The repository runs with \texttt{pip install -r requirements.txt}, \texttt{streamlit run app.py}, and \texttt{python -m pytest} (50 tests). The accuracy numbers rebuild with one command (\texttt{python -m grantscout.build\_eval}), and a refresh command pulls current grants. The deployed site is at \url{https://confluence-unc-fdb8dkfygthzhnex.eastus2-01.azurewebsites.net}. Data is a snapshot: the app reads cached files, so it is only as fresh as the last refresh (here, 8 November 2026).
+
+\textbf{What can still change the result.} The cutoffs we set by eye, the wording of each agency profile, small samples, and grant summaries that omit rules. The first page load after a restart takes minutes on the small server we used.
+
+\textbf{With more time.} We would read full grant documents, refresh on a schedule, add sign-in, compare against the decisions agency staff actually make during a pilot, and test stronger text matching.
+
+\section*{References}
+N.C. Office of State Budget and Management. Strategic plans for DACS, DEQ, DOT, DNCR and DPS (2025). \url{https://www.osbm.nc.gov}. NCDHHS Strategic Plan 2026--2030; NCWRC Strategic Plan 2026--2035; DPI \emph{Achieving Educational Excellence 2025--2030}; N.C. Department of Commerce Strategic Plan 2021--2023.\\
+Simpler.Grants.gov API (open and forecast opportunities); USAspending.gov API (federal assistance awards).
+\end{document}
