@@ -1,0 +1,22 @@
+# secrets and local state
+.env
+*.sqlite
+*.db
+state/
+# build output and caches
+__pycache__/
+.pytest_cache/
+.gstack/
+dist/
+.DS_Store
+*.pkl
+data/cache/openapi.json
+data/cache/sample_search.json
+data/cache/last_pull.json
+# qualifier-round files and large media (not part of this project)
+OverTime*
+Solve-a-thon Qualifier Submission.pdf
+*.mov
+*.mp4
+node_modules/
+Confluence/Confluence_Submission/confluence/

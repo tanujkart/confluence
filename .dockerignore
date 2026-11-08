@@ -1,0 +1,12 @@
+dist/
+.env
+*.mov
+*.mp4
+*.pptx
+*.pdf
+data/plans_raw/
+data/cache/*.pkl
+tests/
+experiments/
+__pycache__/
+.git/
