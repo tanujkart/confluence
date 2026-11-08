@@ -1,0 +1,3020 @@
+{
+ "built": "2026-11-08",
+ "method": {
+  "pool": "closed/archived opportunities posted 2022-2025 open to state governments (Simpler.Grants.gov)",
+  "truth": "federal assistance awards to the agency (USAspending.gov) under the same assistance listing within 2 years of close",
+  "tune_years": [
+   2022,
+   2023
+  ],
+  "test_years": [
+   2024,
+   2025
+  ],
+  "caveats": [
+   "Only wins are public, so precision is a lower bound.",
+   "Join is by program (assistance listing), not by individual application.",
+   "Plan profiles are 2025-2029 and postdate some awards.",
+   "Test sets are small (9-19 wins per agency).",
+   "ALN-level truth credits any grant under a program the agency won, including off-topic ones, so it overstates the cost of precision gates; the strict exact-opportunity check is sparse but independent.",
+   "A funding-category prior (learned from 2022-23 wins only) removes text-only matches in categories an agency never won in; it cost no recall in either period.",
+   "The award-description resemblance cutoff (0.10) was set by eye on 12 live items and validated against the strict set."
+  ]
+ },
+ "text_only": {
+  "COMMERCE": {
+   "tune": {
+    "pool": 2908,
+    "positives": 1,
+    "surfaced": 4,
+    "recommended": 0,
+    "recall": 0.0,
+    "recall_recommended": 0.0,
+    "precision_lower_bound": 0.0,
+    "precision_recommended": null,
+    "base_rate": 0.000343878954607978,
+    "new_program_positives": 0,
+    "new_program_recall": null,
+    "n_missed": 1,
+    "missed_examples": [
+     [
+      "FY 2023 Foreign Labor Certification Grant Planning Guidance",
+      [
+       "17.273"
+      ],
+      973548.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Equitable Transition Models Demonstration Grants (ETM) project",
+      0.084,
+      "text"
+     ],
+     [
+      "DOL Building Pathways to Infrastructure Jobs Grant Program",
+      0.057,
+      "text"
+     ],
+     [
+      "Workforce Data Quality Initiative \u2013 WDQI Round 9",
+      0.045,
+      "text"
+     ],
+     [
+      "FY 2023 Pipeline Emergency Response Grant (PERG) NOFO",
+      0.042,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 3,
+    "surfaced": 4,
+    "recommended": 2,
+    "recall": 0.0,
+    "recall_recommended": 0.0,
+    "precision_lower_bound": 0.0,
+    "precision_recommended": 0.0,
+    "base_rate": 0.0017985611510791368,
+    "new_program_positives": 2,
+    "new_program_recall": 0.0,
+    "n_missed": 3,
+    "missed_examples": [
+     [
+      "Pathway Home 5",
+      [
+       "17.270"
+      ],
+      3163627.0
+     ],
+     [
+      "FY 2024 Foreign Labor Certification Grant Planning Guidance",
+      [
+       "17.273"
+      ],
+      973548.0
+     ],
+     [
+      "Pathway Home 6",
+      [
+       "17.270"
+      ],
+      3163627.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "FEDERAL AND STATE TECHNOLOGY (FAST) PARTNERSHIP PROGRAM FY 2024",
+      0.133,
+      "text"
+     ],
+     [
+      "WOMEN VETERAN ENTREPRENEURSHIP TRAINING PROGRAM (WVETP) 2024",
+      0.088,
+      "text"
+     ],
+     [
+      "Workforce Opportunity for Rural Communities (WORC) Round 6: A Grant Initiative for the Appalachian, Delta, and Northern Border Regions",
+      0.047,
+      "text"
+     ],
+     [
+      "Workforce Data Quality Initiative - WDQI Round 10",
+      0.045,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DACS": {
+   "tune": {
+    "pool": 2908,
+    "positives": 64,
+    "surfaced": 67,
+    "recommended": 13,
+    "recall": 0.375,
+    "recall_recommended": 0.046875,
+    "precision_lower_bound": 0.3582089552238806,
+    "precision_recommended": 0.23076923076923078,
+    "base_rate": 0.02200825309491059,
+    "new_program_positives": 6,
+    "new_program_recall": 0.6666666666666666,
+    "n_missed": 40,
+    "missed_examples": [
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 7)",
+      [
+       "15.615"
+      ],
+      118023.88
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 8)",
+      [
+       "15.615"
+      ],
+      118023.88
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 4)",
+      [
+       "15.615"
+      ],
+      118023.88
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 6)",
+      [
+       "15.615"
+      ],
+      118023.88
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 5)",
+      [
+       "15.615"
+      ],
+      118023.88
+     ],
+     [
+      "Cooperative Endangered Species Conservation Fund: Habitat Conservation Plan (HCP) Land Acquisition Grants Program",
+      [
+       "15.615"
+      ],
+      118023.88
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Federal-State Marketing Improvement Program",
+      0.106,
+      "text"
+     ],
+     [
+      "Head Start/Early Head Start Recipient -- Communities in the state of North Carolina",
+      0.094,
+      "text"
+     ],
+     [
+      "Local Food Promotion Program",
+      0.089,
+      "text"
+     ],
+     [
+      "Refugee Agricultural Partnership Program",
+      0.088,
+      "text"
+     ],
+     [
+      "USDA-AMS-TM-FSMIP-G-22-0004",
+      0.084,
+      "text"
+     ],
+     [
+      "Farmers Market Promotion Program",
+      0.079,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 19,
+    "surfaced": 45,
+    "recommended": 4,
+    "recall": 0.42105263157894735,
+    "recall_recommended": 0.0,
+    "precision_lower_bound": 0.17777777777777778,
+    "precision_recommended": 0.0,
+    "base_rate": 0.011390887290167866,
+    "new_program_positives": 0,
+    "new_program_recall": null,
+    "n_missed": 11,
+    "missed_examples": [
+     [
+      "Conservation Collaboration Grant Agreements Fiscal Year (FY) 2024 Announcement for Program Funding \u2013 NORTH DAKOTA",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Conservation Collaboration Cooperative Agreements Fiscal Year (FY) 2024 Announcement for Program Funding \u2013 NORTH DAKOTA",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "AL NRCS Outreach and Education, FY2024",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Cooperative Conservation Agreements (Wisconsin)",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "2024 Wyoming Conservation Cooperative Agreements",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Conservation Collaboration Cooperative Agreements Fiscal Year (FY) 2024 Notice of Funding Announcement SOUTH DAKOTA",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Federal-State Marketing Improvement Program (FSMIP)",
+      0.099,
+      "text"
+     ],
+     [
+      "FY25 Bureau of Land Management Forest and Woodlands Resource Management- Bureau Wide",
+      0.064,
+      "text"
+     ],
+     [
+      "BJA FY24 Intellectual Property Enforcement Program: Protecting Public Health, Safety, and the Economy from Counterfeit Goods and Product Piracy",
+      0.063,
+      "text"
+     ],
+     [
+      "FY25 Bureau of Land Management Fuels Management and Community Fire Assistance- Bureau wide",
+      0.058,
+      "text"
+     ],
+     [
+      "FY25 Bureau of Land Management Environmental Quality Protection- Bureau wide",
+      0.049,
+      "text"
+     ],
+     [
+      "IIJA/IRA Bureau of Land Management National Operations Center (NOC) Forest and Woodlands Resource Management",
+      0.049,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DEQ": {
+   "tune": {
+    "pool": 2908,
+    "positives": 38,
+    "surfaced": 72,
+    "recommended": 15,
+    "recall": 0.3684210526315789,
+    "recall_recommended": 0.0,
+    "precision_lower_bound": 0.19444444444444445,
+    "precision_recommended": 0.0,
+    "base_rate": 0.013067400275103164,
+    "new_program_positives": 5,
+    "new_program_recall": 0.0,
+    "n_missed": 24,
+    "missed_examples": [
+     [
+      "Fiscal Year 2023 National Coastal Wetlands Conservation Grant Program",
+      [
+       "15.614"
+      ],
+      1000000.0
+     ],
+     [
+      "F23AS00378 - FY 2023 - Sportfishing and Boating Safety Act - BIG Tier 2",
+      [
+       "15.622"
+      ],
+      1500000.0
+     ],
+     [
+      "F23AS00377 - FY 2023 - Sportfishing and Boating Safety Act - BIG Tier 1",
+      [
+       "15.622"
+      ],
+      1500000.0
+     ],
+     [
+      "2023 National Geological & Geophysical Data Preservation Program",
+      [
+       "15.814"
+      ],
+      19934.96
+     ],
+     [
+      "Groundwater and Streamflow Information Program, National Ground-Water Monitoring Network",
+      [
+       "15.980"
+      ],
+      171389.0
+     ],
+     [
+      "National Estuarine Research Reserve System (NERRS) Land Acquisition and Construction Program for Fiscal Year 2023",
+      [
+       "11.420"
+      ],
+      1761934.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Fiscal Year 2023 Flood Mitigation Assistance Swift Current (FMA Swift Current)",
+      0.081,
+      "text"
+     ],
+     [
+      "FY24 Desalination and Water Purification Research Program: Research Projects",
+      0.072,
+      "text"
+     ],
+     [
+      "Desalination and Water Purification Research Program: Research Projects",
+      0.07,
+      "text"
+     ],
+     [
+      "Desalination and Water Purification Research Program Pitch to Pilot FY 23",
+      0.069,
+      "text"
+     ],
+     [
+      "FY22 Coastal Habitat Restoration and Resilience Grants for Underserved Communities, Under the IIJA",
+      0.068,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Cooperating Technical Partners (CTP) Program - Region 5",
+      0.065,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 11,
+    "surfaced": 14,
+    "recommended": 1,
+    "recall": 0.0,
+    "recall_recommended": 0.0,
+    "precision_lower_bound": 0.0,
+    "precision_recommended": 0.0,
+    "base_rate": 0.006594724220623501,
+    "new_program_positives": 4,
+    "new_program_recall": 0.0,
+    "n_missed": 11,
+    "missed_examples": [
+     [
+      "USGS Cooperative Landslide Hazard Mapping and Assessment Program",
+      [
+       "15.821"
+      ],
+      122500.0
+     ],
+     [
+      "F25AS00004_Fiscal Year 2025 National Coastal Wetlands Conservation Grant Program",
+      [
+       "15.614"
+      ],
+      1000000.0
+     ],
+     [
+      "Fiscal Year 2024 Spring National Dam Safety Program State Assistance Grant",
+      [
+       "97.041"
+      ],
+      9516495.0
+     ],
+     [
+      "F25AS00377 - FY 2025 - Sportfishing and Boating Safety Act - Boating Infrastructure Grant (BIG) Tier 1",
+      [
+       "15.622"
+      ],
+      1500000.0
+     ],
+     [
+      "F25AS00378 - FY 2025 - Sportfishing and Boating Safety Act - Boating Infrastructure Grant (BIG) Tier 2",
+      [
+       "15.622"
+      ],
+      1500000.0
+     ],
+     [
+      "FY 25 Bluefin Tuna Research Program",
+      [
+       "11.472"
+      ],
+      360000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Desalination and Water Purification Research Program Pitch to Pilot FY 24",
+      0.071,
+      "text"
+     ],
+     [
+      "Fiscal Year 2024 Flood Mitigation Assistance",
+      0.062,
+      "text"
+     ],
+     [
+      "Fiscal Year 2024 Pre-Disaster Mitigation Grant Program",
+      0.059,
+      "text"
+     ],
+     [
+      "Landscape Scale Restoration Grant Program 2025 West",
+      0.059,
+      "text"
+     ],
+     [
+      "NOAA's Transformational Habitat Restoration and Coastal Resilience Grants Under the Bipartisan Infrastructure Law Round 3",
+      0.057,
+      "text"
+     ],
+     [
+      "FY2025 - Emergency Supplemental Historic Preservation Fund (ESHPF)- Capacity",
+      0.052,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DHHS": {
+   "tune": {
+    "pool": 2908,
+    "positives": 39,
+    "surfaced": 51,
+    "recommended": 4,
+    "recall": 0.1794871794871795,
+    "recall_recommended": 0.05128205128205128,
+    "precision_lower_bound": 0.13725490196078433,
+    "precision_recommended": 0.5,
+    "base_rate": 0.013411279229711142,
+    "new_program_positives": 6,
+    "new_program_recall": 0.16666666666666666,
+    "n_missed": 32,
+    "missed_examples": [
+     [
+      "Maternal and Child Environmental Health Network (MCEHN)",
+      [
+       "93.110"
+      ],
+      173116.62
+     ],
+     [
+      "Connecting Kids to Coverage HEALTHY KIDS 2022 Outreach and Enrollment Cooperative Agreements",
+      [
+       "93.767"
+      ],
+      736075591.0
+     ],
+     [
+      "American Rescue Plan Act \u2013 Pediatric Mental Health Care Access \u2013 New Area Expansion",
+      [
+       "93.110"
+      ],
+      173116.62
+     ],
+     [
+      "Home Visiting Collaborative Improvement and Innovation Network 3.0 (HV CoIIN 3.0)",
+      [
+       "93.870"
+      ],
+      3704693.0
+     ],
+     [
+      "Infant-Toddler Court Program \u2013 National Resource Center",
+      [
+       "93.110"
+      ],
+      173116.62
+     ],
+     [
+      "Infant-Toddler Court Program \u2013 State Awards",
+      [
+       "93.110"
+      ],
+      173116.62
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Traumatic Brain Injury State Partnership Program",
+      0.163,
+      "text"
+     ],
+     [
+      "Rural Health Network Development Planning Program",
+      0.103,
+      "text"
+     ],
+     [
+      "Rural Health Network Development Program",
+      0.094,
+      "text"
+     ],
+     [
+      "National Rural Health Policy, Community, and Collaboration Program",
+      0.09,
+      "text"
+     ],
+     [
+      "PNS: Co-Occurring Resource Center for Individuals with ID/DD",
+      0.085,
+      "text"
+     ],
+     [
+      "Career Pathways Secondary Data Analysis Grants",
+      0.085,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 21,
+    "surfaced": 27,
+    "recommended": 3,
+    "recall": 0.09523809523809523,
+    "recall_recommended": 0.0,
+    "precision_lower_bound": 0.07407407407407407,
+    "precision_recommended": 0.0,
+    "base_rate": 0.012589928057553957,
+    "new_program_positives": 2,
+    "new_program_recall": 0.5,
+    "n_missed": 19,
+    "missed_examples": [
+     [
+      "Information Technology (IT) Implementation and Support Funding for Senior Community Service Employment (SCSEP) State and Territorial Grantees for Program Year (PY) 2023",
+      [
+       "17.235"
+      ],
+      2039224.0
+     ],
+     [
+      "Senior Community Service Employment Program (SCSEP) National Grants Competition for Program Year (PY) 2024",
+      [
+       "17.235"
+      ],
+      2039224.0
+     ],
+     [
+      "Innovations in Nutrition Programs and Services - Coordinated Systems Demonstration",
+      [
+       "93.045"
+      ],
+      11581608.0
+     ],
+     [
+      "Secondary Analyses of Child Care and Early Education Data",
+      [
+       "93.575"
+      ],
+      278791939.0
+     ],
+     [
+      "Child Development Research Fellowship Program",
+      [
+       "93.086",
+       "93.575",
+       "93.600"
+      ],
+      278791939.0
+     ],
+     [
+      "Senior Community Service Employment Program (SCSEP) Optional Demonstration Grants on Sector-Based Training for Low-Income Older Adult Workers",
+      [
+       "17.235"
+      ],
+      2039224.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "National Rural Health Information Clearinghouse Program",
+      0.113,
+      "text"
+     ],
+     [
+      "Rural Health Transformation Program",
+      0.109,
+      "text"
+     ],
+     [
+      "Rural Health Care Services Outreach Program",
+      0.104,
+      "text"
+     ],
+     [
+      "Rural Health Network Development Planning Program",
+      0.087,
+      "text"
+     ],
+     [
+      "Medicare Rural Hospital Flexibility Program",
+      0.079,
+      "text"
+     ],
+     [
+      "Expanding Outreach and Professional Training to Engage Older Adults with Behavioral Health Conditions in Evidence-Based Health Promotion Programs",
+      0.079,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DNCR": {
+   "tune": {
+    "pool": 2908,
+    "positives": 51,
+    "surfaced": 79,
+    "recommended": 14,
+    "recall": 0.49019607843137253,
+    "recall_recommended": 0.058823529411764705,
+    "precision_lower_bound": 0.31645569620253167,
+    "precision_recommended": 0.21428571428571427,
+    "base_rate": 0.017537826685006877,
+    "new_program_positives": 1,
+    "new_program_recall": 0.0,
+    "n_missed": 26,
+    "missed_examples": [
+     [
+      "American Battlefield Protection Program - Battlefield Interpretation Grant",
+      [
+       "15.926"
+      ],
+      142340.0
+     ],
+     [
+      "FY2021 Historic Preservation Fund - Semiquincentennial Grants",
+      [
+       "15.904"
+      ],
+      555334.0
+     ],
+     [
+      "FY2022 Battlefield Restoration Grants",
+      [
+       "15.926"
+      ],
+      142340.0
+     ],
+     [
+      "Archival Projects",
+      [
+       "89.003"
+      ],
+      142000.0
+     ],
+     [
+      "Public Engagement with Historical Records",
+      [
+       "89.003"
+      ],
+      142000.0
+     ],
+     [
+      "FY2022 Historic Preservation Fund- African American Civil Rights- History Grants",
+      [
+       "15.904"
+      ],
+      750000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "National Digital Newspaper Program",
+      0.102,
+      "text"
+     ],
+     [
+      "National Digital Newspaper Program",
+      0.1,
+      "text"
+     ],
+     [
+      "IIJA Bureau of Land Management Wyoming Youth and Conservation Corps.",
+      0.095,
+      "text"
+     ],
+     [
+      "Digital Projects for the Public",
+      0.089,
+      "text"
+     ],
+     [
+      "Digital Projects for the Public",
+      0.089,
+      "text"
+     ],
+     [
+      "2024 National Urban and Community Forestry Challenge Cost Share Grant Program",
+      0.074,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 17,
+    "surfaced": 36,
+    "recommended": 4,
+    "recall": 0.47058823529411764,
+    "recall_recommended": 0.058823529411764705,
+    "precision_lower_bound": 0.2222222222222222,
+    "precision_recommended": 0.25,
+    "base_rate": 0.010191846522781775,
+    "new_program_positives": 6,
+    "new_program_recall": 0.8333333333333334,
+    "n_missed": 9,
+    "missed_examples": [
+     [
+      "FY2024 ABPP - Battlefield Restoration Grants",
+      [
+       "15.926"
+      ],
+      100000.0
+     ],
+     [
+      "FY2024 ABPP - Battlefield Interpretation Grant",
+      [
+       "15.926"
+      ],
+      100000.0
+     ],
+     [
+      "Land and Water Conservation Fund State Assistance + Readiness and Recreation Initiative- FY24",
+      [
+       "15.916"
+      ],
+      8679930.0
+     ],
+     [
+      "LWCF Administrative Grant Award - FY24",
+      [
+       "15.916"
+      ],
+      8679930.0
+     ],
+     [
+      "LWCF State Assistance Formula Grants - Planning - FY24",
+      [
+       "15.916"
+      ],
+      8679930.0
+     ],
+     [
+      "FY2024 Historic Preservation Fund- African American Civil Rights- History Grants",
+      [
+       "15.966"
+      ],
+      75000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "National Digital Newspaper Program",
+      0.102,
+      "text"
+     ],
+     [
+      "National Digital Newspaper Program",
+      0.102,
+      "text"
+     ],
+     [
+      "Digital Projects for the Public",
+      0.089,
+      "text"
+     ],
+     [
+      "Cultural Resources Management Services",
+      0.063,
+      "text"
+     ],
+     [
+      "Institutes for Higher Education Faculty and K-12 Educators",
+      0.063,
+      "text"
+     ],
+     [
+      "Southwest Border Resource Protection Program",
+      0.063,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DOT": {
+   "tune": {
+    "pool": 2908,
+    "positives": 19,
+    "surfaced": 9,
+    "recommended": 7,
+    "recall": 0.10526315789473684,
+    "recall_recommended": 0.10526315789473684,
+    "precision_lower_bound": 0.2222222222222222,
+    "precision_recommended": 0.2857142857142857,
+    "base_rate": 0.006533700137551582,
+    "new_program_positives": 6,
+    "new_program_recall": 0.0,
+    "n_missed": 17,
+    "missed_examples": [
+     [
+      "FY 2022 Competitive Funding Opportunity; Low or No Emission Grant Program",
+      [
+       "20.526"
+      ],
+      3416137.0
+     ],
+     [
+      "FY 2022 Competitive Funding Opportunity: Buses and Bus Facilities Competitive Program",
+      [
+       "20.526"
+      ],
+      3416137.0
+     ],
+     [
+      "FY 2022 Competitive Funding Opportunity: Passenger Ferry Grant Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY 2022 Competitive Funding Opportunity: Ferry Service for Rural Communities Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY 2022 Competitive Funding Opportunity: Electric or Low-Emitting Ferry Pilot Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY22 Consolidated Rail Infrastructure and Safety Improvements Grant Program",
+      [
+       "20.325"
+      ],
+      34898895.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "FY 2023 Transit Standards Development Program",
+      0.127,
+      "text"
+     ],
+     [
+      "FY 2022 High Priority Program \u2013 Innovative Technology Deployment (HP-ITD)",
+      0.068,
+      "text"
+     ],
+     [
+      "FY23 High Priority Program \u2013 Innovative Technology Deployment (HP-ITD)",
+      0.067,
+      "text"
+     ],
+     [
+      "FY 2024 Competitive Funding Opportunity: All Stations Accessibility Program",
+      0.057,
+      "text"
+     ],
+     [
+      "FY 2022 Competitive Funding Opportunity: All Stations Accessibility Program",
+      0.057,
+      "text"
+     ],
+     [
+      "FY 2022 Hazardous Materials Emergency Preparedness (HMEP) Grants (States and Territories only)",
+      0.032,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 13,
+    "surfaced": 6,
+    "recommended": 2,
+    "recall": 0.07692307692307693,
+    "recall_recommended": 0.0,
+    "precision_lower_bound": 0.16666666666666666,
+    "precision_recommended": 0.0,
+    "base_rate": 0.0077937649880095924,
+    "new_program_positives": 6,
+    "new_program_recall": 0.0,
+    "n_missed": 12,
+    "missed_examples": [
+     [
+      "FY22-CRISI Congressional Directed - White River Junction Station Platform Improvement",
+      [
+       "20.325"
+      ],
+      34898895.0
+     ],
+     [
+      "FY2024 Competitive Funding Opportunity: Buses and Bus Facilities Program",
+      [
+       "20.526"
+      ],
+      8391619.0
+     ],
+     [
+      "FY2024 Competitive Funding Opportunity: Low- or No-Emission Program",
+      [
+       "20.526"
+      ],
+      8391619.0
+     ],
+     [
+      "Innovative Finance and Asset Concessions Grant Program",
+      [
+       "20.945"
+      ],
+      750000.0
+     ],
+     [
+      "FY23-24 Consolidated Rail Infrastructure and Safety Improvements Grant Program",
+      [
+       "20.325"
+      ],
+      34898895.0
+     ],
+     [
+      "FY 2024 Competitive Funding Opportunity: Ferry Service for Rural Communities Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "FY 2025 HMEP Grant Program States and Territories",
+      0.065,
+      "text"
+     ],
+     [
+      "FY2025 High Priority Program \u2013 Innovative Technology Deployment (HP-ITD)",
+      0.05,
+      "text"
+     ],
+     [
+      "FY21-24 Restoration and Enhancement Grant Program",
+      0.034,
+      "text"
+     ],
+     [
+      "FY 2024 PIPELINE EMERGENCY RESPONSE GRANT (PERG)",
+      0.032,
+      "text"
+     ],
+     [
+      "FY 2025 PIPELINE EMERGENCY RESPONSE GRANT (PERG)",
+      0.032,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DPI": {
+   "tune": {
+    "pool": 2908,
+    "positives": 12,
+    "surfaced": 23,
+    "recommended": 7,
+    "recall": 0.25,
+    "recall_recommended": 0.08333333333333333,
+    "precision_lower_bound": 0.13043478260869565,
+    "precision_recommended": 0.14285714285714285,
+    "base_rate": 0.0041265474552957355,
+    "new_program_positives": 3,
+    "new_program_recall": 0.0,
+    "n_missed": 9,
+    "missed_examples": [
+     [
+      "OSERS: OSEP: Technical Assistance Center on Positive Social, Emotional, and Behavioral Outcomes for Young Children with, and At Risk for, Developmental Delays or Disabilities Assistance Listing Number 84.326B",
+      [
+       "84.326"
+      ],
+      1359936.0
+     ],
+     [
+      "OSERS: OSEP: Technical Assistance and Dissemination to Improve Services and Results for Children with Disabilities\u2014National Technical Assistance Center for Inclusive Practices and Policies Assistance Listing Number (ALN) 84.326Y",
+      [
+       "84.326"
+      ],
+      1359936.0
+     ],
+     [
+      "OSERS: OSEP: Technical Assistance and Dissemination to Improve Services and Results for Children with Disabilities\u2014National Technical Assistance Center to Support Implementation and Scaling Up of Evidence-Based Practices, Assistance Listing Number 84.326K",
+      [
+       "84.326"
+      ],
+      1359936.0
+     ],
+     [
+      "OSERS: OSEP: Technical Assistance and Dissemination to Improve Services and Results for Children with Disabilities\u2014Early Childhood Systems Technical Assistance Center, Assistance Listing Number (ALN) 84.326P",
+      [
+       "84.326"
+      ],
+      1359936.0
+     ],
+     [
+      "Office of Elementary and Secondary Education (OESE): Innovation and Early Learning Programs: Education Innovation and Research (EIR) Program\u2014Expansion Grants Assistance Listing Number (ALN) 84.411A",
+      [
+       "84.411"
+      ],
+      7868972.0
+     ],
+     [
+      "Office of Elementary and Secondary Education (OESE): Innovation and Early Learning Programs: Education Innovation and Research (EIR) Program\u2014Mid-Phase Grants Assistance Listing Number (ALN) 84.411B",
+      [
+       "84.411"
+      ],
+      7868972.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "IES-NCER: Lead of a Career and Technical Education (CTE) Network under the fiscal year (FY) 2023 Research Networks Focused on Critical Problems of Education Policy and Practice Grant Program, Assistance Listing Number (ALN) 84.305N-2",
+      0.078,
+      "text"
+     ],
+     [
+      "Office of Elementary and Secondary Education (OESE): School Choice & Improvement Programs (SCIP): Full-Service Community Schools (FSCS) Program, Assistance Listing Number 84.215J",
+      0.066,
+      "text"
+     ],
+     [
+      "BJA FY 23 Preventing School Violence: BJA's STOP School Violence Program",
+      0.062,
+      "text"
+     ],
+     [
+      "Institute of Education Sciences (IES): National Center for Education Research (NCER): Research Networks Focused on Critical Problems of Education Policy and Practice Assistance Listing Number (ALN) 84.305N-1",
+      0.059,
+      "text"
+     ],
+     [
+      "Team Nutrition Training Grants 2023",
+      0.055,
+      "text"
+     ],
+     [
+      "Fiscal Year 2024 Statewide K-12 Environmental Literacy Capacity Building",
+      0.054,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 2,
+    "surfaced": 23,
+    "recommended": 5,
+    "recall": 0.0,
+    "recall_recommended": 0.0,
+    "precision_lower_bound": 0.0,
+    "precision_recommended": 0.0,
+    "base_rate": 0.001199040767386091,
+    "new_program_positives": 0,
+    "new_program_recall": null,
+    "n_missed": 2,
+    "missed_examples": [
+     [
+      "Office of Special Education and Rehabilitative Services (OSERS): Office of Special Education Programs (OSEP): State Personnel Development Grants (SPDG) Program, Assistance Listing Number 84.323A",
+      [
+       "84.323"
+      ],
+      799635.0
+     ],
+     [
+      "Office of Special Education and Rehabilitative Services (OSERS): Office of Special Education Programs (OSEP): State Personnel Development Grants (SPDG) Program, Assistance Listing Number 84.323A",
+      [
+       "84.323"
+      ],
+      799635.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Humanities Research Centers on Artificial Intelligence",
+      0.07,
+      "text"
+     ],
+     [
+      "Humanities Research Centers on Artificial Intelligence",
+      0.069,
+      "text"
+     ],
+     [
+      "BJA FY24 STOP School Violence Program Competitive Solicitation",
+      0.066,
+      "text"
+     ],
+     [
+      "OJJDP FY24 Enhancing School Capacity To Address Youth Violence",
+      0.064,
+      "text"
+     ],
+     [
+      "OJJDP FY24 Opioid Affected Youth Initiative",
+      0.062,
+      "text"
+     ],
+     [
+      "BJA FY25 Student, Teachers, and Officers Preventing (STOP) School Violence Program",
+      0.052,
+      "text"
+     ]
+    ]
+   }
+  },
+  "NCEM": {
+   "tune": {
+    "pool": 2908,
+    "positives": 43,
+    "surfaced": 68,
+    "recommended": 20,
+    "recall": 0.23255813953488372,
+    "recall_recommended": 0.23255813953488372,
+    "precision_lower_bound": 0.14705882352941177,
+    "precision_recommended": 0.5,
+    "base_rate": 0.014786795048143054,
+    "new_program_positives": 11,
+    "new_program_recall": 0.9090909090909091,
+    "n_missed": 33,
+    "missed_examples": [
+     [
+      "Fiscal Year (FY) 2022 Community Assistance Program - State Support Services Element (CAP-SSSE) Program - Region 8",
+      [
+       "97.023"
+      ],
+      430946.75
+     ],
+     [
+      "Fiscal Year (FY) 2022 Community Assistance Program - State Support Services Element (CAP-SSSE) Program - Region 9",
+      [
+       "97.023"
+      ],
+      430946.75
+     ],
+     [
+      "Fiscal Year (FY) 2022 Community Assistance Program - State Support Services Element (CAP-SSSE) Program - Region 5",
+      [
+       "97.023"
+      ],
+      430946.75
+     ],
+     [
+      "Fiscal Year (FY) 2022 Community Assistance Program - State Support Services Element (CAP-SSSE) Program - Region 1",
+      [
+       "97.023"
+      ],
+      430946.75
+     ],
+     [
+      "Fiscal Year (FY) 2022 Community Assistance Program - State Support Services Element (CAP-SSSE) Program - Region 2",
+      [
+       "97.023"
+      ],
+      430946.75
+     ],
+     [
+      "Fiscal Year (FY) 2022 Community Assistance Program - State Support Services Element (CAP-SSSE) Program - Region 4",
+      [
+       "97.023"
+      ],
+      430946.75
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 4",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 10",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 8",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 9",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 2",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 3",
+      0.087,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 9,
+    "surfaced": 15,
+    "recommended": 2,
+    "recall": 0.4444444444444444,
+    "recall_recommended": 0.2222222222222222,
+    "precision_lower_bound": 0.26666666666666666,
+    "precision_recommended": 1.0,
+    "base_rate": 0.00539568345323741,
+    "new_program_positives": 5,
+    "new_program_recall": 0.4,
+    "n_missed": 5,
+    "missed_examples": [
+     [
+      "Fiscal Year 2024 Targeted Violence and Terrorism Prevention Grant Program",
+      [
+       "97.132"
+      ],
+      900000.0
+     ],
+     [
+      "Fiscal Year 2024 Community Assistance Program-State Support Services Element (CAP-SSSE)",
+      [
+       "97.023"
+      ],
+      478383.78
+     ],
+     [
+      "Fiscal Year 2024 State and Local Cybersecurity Grant Program",
+      [
+       "97.137"
+      ],
+      8189359.0
+     ],
+     [
+      "Fiscal Year 2025 State and Local Cybersecurity Grant Program",
+      [
+       "97.137"
+      ],
+      2688742.0
+     ],
+     [
+      "Fiscal Year 2025 Next Generation Warning System Grant Program",
+      [
+       "97.138"
+      ],
+      8000000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "FY 2024 PIPELINE EMERGENCY RESPONSE GRANT (PERG)",
+      0.067,
+      "text"
+     ],
+     [
+      "FY 2025 PIPELINE EMERGENCY RESPONSE GRANT (PERG)",
+      0.067,
+      "text"
+     ],
+     [
+      "FY24 IIJA/IRA Bureau of Land Management Headquarters (HQ) Rangeland Resource Management",
+      0.066,
+      "text"
+     ],
+     [
+      "FY 24 IRA Bureau of Land Management Headquarters (HQ) Aquatic Resource Management",
+      0.062,
+      "text"
+     ],
+     [
+      "IIJA/IRA Bureau of Land Management National Operations Center (NOC) Wildlife Resource Management",
+      0.059,
+      "text"
+     ],
+     [
+      "IIJA/IRA Bureau of Land Management UTAH Aquatic Resource Management",
+      0.056,
+      "text"
+     ]
+    ]
+   }
+  },
+  "WRC": {
+   "tune": {
+    "pool": 2908,
+    "positives": 57,
+    "surfaced": 75,
+    "recommended": 15,
+    "recall": 0.24561403508771928,
+    "recall_recommended": 0.14035087719298245,
+    "precision_lower_bound": 0.18666666666666668,
+    "precision_recommended": 0.5333333333333333,
+    "base_rate": 0.019601100412654747,
+    "new_program_positives": 6,
+    "new_program_recall": 0.6666666666666666,
+    "n_missed": 43,
+    "missed_examples": [
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 7)",
+      [
+       "15.615"
+      ],
+      491000.0
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 8)",
+      [
+       "15.615"
+      ],
+      491000.0
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 4)",
+      [
+       "15.615"
+      ],
+      491000.0
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 6)",
+      [
+       "15.615"
+      ],
+      491000.0
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 5)",
+      [
+       "15.615"
+      ],
+      491000.0
+     ],
+     [
+      "FY 2022 Cooperative Endangered Species Conservation Fund (CESCF) Traditional Conservation Grants Program (Service Legacy Region 2)",
+      [
+       "15.615"
+      ],
+      491000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "F23AS00032 - 2023 Coastal Program",
+      0.141,
+      "text"
+     ],
+     [
+      "F24AS00022 - Coastal Program - FY24",
+      0.134,
+      "text"
+     ],
+     [
+      "F22AS00420 - FY 22 Great Lakes Restoration Initiative \u2013 Joint Venture Habitat Restoration and Protection",
+      0.127,
+      "text"
+     ],
+     [
+      "Partners for Fish and Wildlife FY23",
+      0.127,
+      "text"
+     ],
+     [
+      "Partners for Fish and Wildlife FY24",
+      0.121,
+      "text"
+     ],
+     [
+      "Fish and Wildlife Coordination Act Program Fiscal Year 2022",
+      0.109,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 8,
+    "surfaced": 25,
+    "recommended": 5,
+    "recall": 0.375,
+    "recall_recommended": 0.375,
+    "precision_lower_bound": 0.12,
+    "precision_recommended": 0.6,
+    "base_rate": 0.004796163069544364,
+    "new_program_positives": 1,
+    "new_program_recall": 0.0,
+    "n_missed": 5,
+    "missed_examples": [
+     [
+      "F24AS00295 White-nose Syndrome Grants to States and Tribes - 2024",
+      [
+       "15.684"
+      ],
+      60000.0
+     ],
+     [
+      "F24AS00256 2024 State and Interstate Aquatic Nuisance Species Management Plan Grant Program",
+      [
+       "15.608"
+      ],
+      225000.0
+     ],
+     [
+      "F24AS00365 Wisconsin Headwaters to Coast Initiative",
+      [
+       "15.654"
+      ],
+      6000000.0
+     ],
+     [
+      "F24AS00367 FWS - White-nose Syndrome Research for Conservation Grants - 2024",
+      [
+       "15.684"
+      ],
+      60000.0
+     ],
+     [
+      "State Recreational Boating Safety (RBS) Grant Program",
+      [
+       "97.012"
+      ],
+      2822284.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "F25AS00188 Coastal Program FY25",
+      0.154,
+      "text"
+     ],
+     [
+      "F25AS00105: Great Lakes Fish and Wildlife Restoration Act FY 2025",
+      0.11,
+      "text"
+     ],
+     [
+      "F26AS00006 2026 Multistate Conservation Grant Program Announcement",
+      0.106,
+      "text"
+     ],
+     [
+      "FY25 Bureau of Land Management Wildlife Resource Management Program- Bureau wide",
+      0.104,
+      "text"
+     ],
+     [
+      "F25AS00007 Multistate Conservation Grant Program Announcement",
+      0.102,
+      "text"
+     ],
+     [
+      "F26AS00005_FY 2026_National Coastal Wetlands Conservation Grant Program_Notice of Funding Opportunity",
+      0.1,
+      "text"
+     ]
+    ]
+   }
+  }
+ },
+ "text_plus_history": {
+  "COMMERCE": {
+   "tune": {
+    "pool": 2908,
+    "positives": 1,
+    "surfaced": 5,
+    "recommended": 1,
+    "recall": 1.0,
+    "recall_recommended": 1.0,
+    "precision_lower_bound": 0.2,
+    "precision_recommended": 1.0,
+    "base_rate": 0.000343878954607978,
+    "new_program_positives": 0,
+    "new_program_recall": null,
+    "n_missed": 0,
+    "missed_examples": [],
+    "false_alarm_examples": [
+     [
+      "Equitable Transition Models Demonstration Grants (ETM) project",
+      0.084,
+      "text"
+     ],
+     [
+      "DOL Building Pathways to Infrastructure Jobs Grant Program",
+      0.057,
+      "text"
+     ],
+     [
+      "Workforce Data Quality Initiative \u2013 WDQI Round 9",
+      0.045,
+      "text"
+     ],
+     [
+      "FY 2023 Pipeline Emergency Response Grant (PERG) NOFO",
+      0.042,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 3,
+    "surfaced": 6,
+    "recommended": 4,
+    "recall": 0.3333333333333333,
+    "recall_recommended": 0.3333333333333333,
+    "precision_lower_bound": 0.16666666666666666,
+    "precision_recommended": 0.25,
+    "base_rate": 0.0017985611510791368,
+    "new_program_positives": 2,
+    "new_program_recall": 0.0,
+    "n_missed": 2,
+    "missed_examples": [
+     [
+      "Pathway Home 5",
+      [
+       "17.270"
+      ],
+      3163627.0
+     ],
+     [
+      "Pathway Home 6",
+      [
+       "17.270"
+      ],
+      3163627.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "FEDERAL AND STATE TECHNOLOGY (FAST) PARTNERSHIP PROGRAM FY 2024",
+      0.133,
+      "text"
+     ],
+     [
+      "WOMEN VETERAN ENTREPRENEURSHIP TRAINING PROGRAM (WVETP) 2024",
+      0.088,
+      "text"
+     ],
+     [
+      "Workforce Opportunity for Rural Communities (WORC) Round 6: A Grant Initiative for the Appalachian, Delta, and Northern Border Regions",
+      0.047,
+      "text"
+     ],
+     [
+      "Workforce Data Quality Initiative - WDQI Round 10",
+      0.045,
+      "text"
+     ],
+     [
+      "Foreign Labor Certification Grant Planning Guidance for Fiscal Year (FY) 2025 through FY 2028 (Change 1)",
+      0.03,
+      "history"
+     ]
+    ]
+   }
+  },
+  "DACS": {
+   "tune": {
+    "pool": 2908,
+    "positives": 64,
+    "surfaced": 113,
+    "recommended": 68,
+    "recall": 0.796875,
+    "recall_recommended": 0.609375,
+    "precision_lower_bound": 0.45132743362831856,
+    "precision_recommended": 0.5735294117647058,
+    "base_rate": 0.02200825309491059,
+    "new_program_positives": 6,
+    "new_program_recall": 0.6666666666666666,
+    "n_missed": 13,
+    "missed_examples": [
+     [
+      "Local Food for Schools Cooperative Agreement Program (LFS)",
+      [
+       "10.185"
+      ],
+      5677516.0
+     ],
+     [
+      "Landscape Scale Restoration Grant Program 2023 Northeast and Midwest",
+      [
+       "10.664"
+      ],
+      3312354.0
+     ],
+     [
+      "Soil Carbon Monitoring Training and Outreach Agreements",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Conservation Collaboration Grant Agreements Fiscal Year (FY) 2023 Announcement for Program Funding \u2013 NORTH DAKOTA",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Conservation Collaboration Cooperative Agreements Fiscal Year (FY) 2023 Announcement for Program Funding \u2013 NORTH DAKOTA",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Cooperative Conservation Agreements Wisconsin",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Federal-State Marketing Improvement Program",
+      0.106,
+      "text"
+     ],
+     [
+      "Head Start/Early Head Start Recipient -- Communities in the state of North Carolina",
+      0.094,
+      "text"
+     ],
+     [
+      "Local Food Promotion Program",
+      0.089,
+      "text"
+     ],
+     [
+      "Refugee Agricultural Partnership Program",
+      0.088,
+      "text"
+     ],
+     [
+      "USDA-AMS-TM-FSMIP-G-22-0004",
+      0.084,
+      "text"
+     ],
+     [
+      "Farmers Market Promotion Program",
+      0.079,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 19,
+    "surfaced": 60,
+    "recommended": 26,
+    "recall": 0.5263157894736842,
+    "recall_recommended": 0.21052631578947367,
+    "precision_lower_bound": 0.16666666666666666,
+    "precision_recommended": 0.15384615384615385,
+    "base_rate": 0.011390887290167866,
+    "new_program_positives": 0,
+    "new_program_recall": null,
+    "n_missed": 9,
+    "missed_examples": [
+     [
+      "Conservation Collaboration Grant Agreements Fiscal Year (FY) 2024 Announcement for Program Funding \u2013 NORTH DAKOTA",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Conservation Collaboration Cooperative Agreements Fiscal Year (FY) 2024 Announcement for Program Funding \u2013 NORTH DAKOTA",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "AL NRCS Outreach and Education, FY2024",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Cooperative Conservation Agreements (Wisconsin)",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Conservation Collaboration Cooperative Agreements Fiscal Year (FY) 2024 Notice of Funding Announcement SOUTH DAKOTA",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ],
+     [
+      "Community Agriculture Grants (Wisconsin)",
+      [
+       "10.902"
+      ],
+      1800000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Federal-State Marketing Improvement Program (FSMIP)",
+      0.099,
+      "text"
+     ],
+     [
+      "FY25 Bureau of Land Management Forest and Woodlands Resource Management- Bureau Wide",
+      0.064,
+      "text"
+     ],
+     [
+      "BJA FY24 Intellectual Property Enforcement Program: Protecting Public Health, Safety, and the Economy from Counterfeit Goods and Product Piracy",
+      0.063,
+      "text"
+     ],
+     [
+      "FY25 Bureau of Land Management Fuels Management and Community Fire Assistance- Bureau wide",
+      0.058,
+      "text"
+     ],
+     [
+      "FY25 Bureau of Land Management Environmental Quality Protection- Bureau wide",
+      0.049,
+      "text"
+     ],
+     [
+      "IIJA/IRA Bureau of Land Management National Operations Center (NOC) Forest and Woodlands Resource Management",
+      0.049,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DEQ": {
+   "tune": {
+    "pool": 2908,
+    "positives": 38,
+    "surfaced": 90,
+    "recommended": 47,
+    "recall": 0.7631578947368421,
+    "recall_recommended": 0.7631578947368421,
+    "precision_lower_bound": 0.32222222222222224,
+    "precision_recommended": 0.6170212765957447,
+    "base_rate": 0.013067400275103164,
+    "new_program_positives": 5,
+    "new_program_recall": 0.0,
+    "n_missed": 9,
+    "missed_examples": [
+     [
+      "2023 Bycatch Reduction Engineering Program",
+      [
+       "11.472"
+      ],
+      360000.0
+     ],
+     [
+      "Earth Mapping Resources Initiative (Earth MRI) Mine Waste Cooperative Agreements",
+      [
+       "15.073"
+      ],
+      145321.62
+     ],
+     [
+      "Cetacean Research in the Pacific Islands - 2023",
+      [
+       "11.472"
+      ],
+      360000.0
+     ],
+     [
+      "FY24 Bluefin Tuna Research Program",
+      [
+       "11.472"
+      ],
+      360000.0
+     ],
+     [
+      "2023 Funding Opportunity Announcement for Energy Future Grants (EFG) Creating a Community-Led Energy Future",
+      [
+       "81.041"
+      ],
+      104705557.0
+     ],
+     [
+      "Notice of Intent (NOI) DE-FOA-0003203 To Issue Funding Opportunity Announcement (FOA) DE-FOA-0003204 \"Bipartisan Infrastructure Law (BIL): Energy Auditor Training (EAT) Program\"",
+      [
+       "81.041"
+      ],
+      104705557.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Fiscal Year 2023 Flood Mitigation Assistance Swift Current (FMA Swift Current)",
+      0.081,
+      "text"
+     ],
+     [
+      "FY24 Desalination and Water Purification Research Program: Research Projects",
+      0.072,
+      "text"
+     ],
+     [
+      "Desalination and Water Purification Research Program: Research Projects",
+      0.07,
+      "text"
+     ],
+     [
+      "Desalination and Water Purification Research Program Pitch to Pilot FY 23",
+      0.069,
+      "text"
+     ],
+     [
+      "FY22 Coastal Habitat Restoration and Resilience Grants for Underserved Communities, Under the IIJA",
+      0.068,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Cooperating Technical Partners (CTP) Program - Region 9",
+      0.065,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 11,
+    "surfaced": 27,
+    "recommended": 15,
+    "recall": 0.5454545454545454,
+    "recall_recommended": 0.5454545454545454,
+    "precision_lower_bound": 0.2222222222222222,
+    "precision_recommended": 0.4,
+    "base_rate": 0.006594724220623501,
+    "new_program_positives": 4,
+    "new_program_recall": 0.0,
+    "n_missed": 5,
+    "missed_examples": [
+     [
+      "USGS Cooperative Landslide Hazard Mapping and Assessment Program",
+      [
+       "15.821"
+      ],
+      122500.0
+     ],
+     [
+      "FY 25 Bluefin Tuna Research Program",
+      [
+       "11.472"
+      ],
+      360000.0
+     ],
+     [
+      "FY2025 Inflation Reduction Act (IRA) - NOAA Fisheries Citizen Science Funding Opportunity",
+      [
+       "11.472"
+      ],
+      360000.0
+     ],
+     [
+      "USGS Cooperative Landslide Hazard Mapping and Assessment Program",
+      [
+       "15.821"
+      ],
+      122500.0
+     ],
+     [
+      "Inflation Reduction Act (IRA) of 2022: State-Based Home Energy Efficiency Contractor Training Competitive Grant Program",
+      [
+       "81.041"
+      ],
+      104705557.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Desalination and Water Purification Research Program Pitch to Pilot FY 24",
+      0.071,
+      "text"
+     ],
+     [
+      "Fiscal Year 2024 Flood Mitigation Assistance",
+      0.062,
+      "text"
+     ],
+     [
+      "Fiscal Year 2024 Pre-Disaster Mitigation Grant Program",
+      0.059,
+      "text"
+     ],
+     [
+      "Landscape Scale Restoration Grant Program 2025 West",
+      0.059,
+      "text"
+     ],
+     [
+      "NOAA's Transformational Habitat Restoration and Coastal Resilience Grants Under the Bipartisan Infrastructure Law Round 3",
+      0.057,
+      "text"
+     ],
+     [
+      "FY2025 -Emergency Supplemental Historic Preservation Fund (ESHPF) -Preservation",
+      0.052,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DHHS": {
+   "tune": {
+    "pool": 2908,
+    "positives": 39,
+    "surfaced": 115,
+    "recommended": 98,
+    "recall": 0.4358974358974359,
+    "recall_recommended": 0.41025641025641024,
+    "precision_lower_bound": 0.14782608695652175,
+    "precision_recommended": 0.16326530612244897,
+    "base_rate": 0.013411279229711142,
+    "new_program_positives": 6,
+    "new_program_recall": 0.16666666666666666,
+    "n_missed": 22,
+    "missed_examples": [
+     [
+      "Maternal and Child Environmental Health Network (MCEHN)",
+      [
+       "93.110"
+      ],
+      173116.62
+     ],
+     [
+      "American Rescue Plan Act \u2013 Pediatric Mental Health Care Access \u2013 New Area Expansion",
+      [
+       "93.110"
+      ],
+      173116.62
+     ],
+     [
+      "Infant-Toddler Court Program \u2013 National Resource Center",
+      [
+       "93.110"
+      ],
+      173116.62
+     ],
+     [
+      "Infant-Toddler Court Program \u2013 State Awards",
+      [
+       "93.110"
+      ],
+      173116.62
+     ],
+     [
+      "Early Childhood Developmental Health Systems: Evidence to Impact",
+      [
+       "93.110"
+      ],
+      173116.62
+     ],
+     [
+      "Hereditary Hemorrhagic Telangiectasia (HHT) Center",
+      [
+       "93.110"
+      ],
+      173116.62
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Traumatic Brain Injury State Partnership Program",
+      0.163,
+      "both"
+     ],
+     [
+      "Rural Health Network Development Planning Program",
+      0.103,
+      "both"
+     ],
+     [
+      "Rural Health Network Development Program",
+      0.094,
+      "both"
+     ],
+     [
+      "National Rural Health Policy, Community, and Collaboration Program",
+      0.09,
+      "both"
+     ],
+     [
+      "PNS: Co-Occurring Resource Center for Individuals with ID/DD",
+      0.085,
+      "text"
+     ],
+     [
+      "Career Pathways Secondary Data Analysis Grants",
+      0.085,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 21,
+    "surfaced": 100,
+    "recommended": 85,
+    "recall": 0.8095238095238095,
+    "recall_recommended": 0.7619047619047619,
+    "precision_lower_bound": 0.17,
+    "precision_recommended": 0.18823529411764706,
+    "base_rate": 0.012589928057553957,
+    "new_program_positives": 2,
+    "new_program_recall": 0.5,
+    "n_missed": 4,
+    "missed_examples": [
+     [
+      "Child Development Research Fellowship Program",
+      [
+       "93.086",
+       "93.575",
+       "93.600"
+      ],
+      278791939.0
+     ],
+     [
+      "WIC State Agency General Infrastructure Grants",
+      [
+       "10.578"
+      ],
+      328647.0
+     ],
+     [
+      "Access to Infant and Toddler Care and Education: Research and Evaluation",
+      [
+       "93.575"
+      ],
+      278791939.0
+     ],
+     [
+      "Center for Home-based Child Care Research",
+      [
+       "93.575"
+      ],
+      278791939.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "National Rural Health Information Clearinghouse Program",
+      0.113,
+      "text"
+     ],
+     [
+      "Rural Health Transformation Program",
+      0.109,
+      "text"
+     ],
+     [
+      "Rural Health Care Services Outreach Program",
+      0.104,
+      "both"
+     ],
+     [
+      "Rural Health Network Development Planning Program",
+      0.087,
+      "both"
+     ],
+     [
+      "Medicare Rural Hospital Flexibility Program",
+      0.079,
+      "both"
+     ],
+     [
+      "Expanding Outreach and Professional Training to Engage Older Adults with Behavioral Health Conditions in Evidence-Based Health Promotion Programs",
+      0.079,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DNCR": {
+   "tune": {
+    "pool": 2908,
+    "positives": 51,
+    "surfaced": 107,
+    "recommended": 64,
+    "recall": 0.9019607843137255,
+    "recall_recommended": 0.9019607843137255,
+    "precision_lower_bound": 0.42990654205607476,
+    "precision_recommended": 0.71875,
+    "base_rate": 0.017537826685006877,
+    "new_program_positives": 1,
+    "new_program_recall": 0.0,
+    "n_missed": 5,
+    "missed_examples": [
+     [
+      "Archival Projects",
+      [
+       "89.003"
+      ],
+      142000.0
+     ],
+     [
+      "Archives Leadership Institute",
+      [
+       "89.003"
+      ],
+      142000.0
+     ],
+     [
+      "Land and Water Conservation Fund State Assistance + Readiness and Environmental Protection Integration Partnership Challenge Program",
+      [
+       "12.017",
+       "15.916"
+      ],
+      8679930.0
+     ],
+     [
+      "John H. Prescott Marine Mammal Rescue Assistance Grant",
+      [
+       "11.439"
+      ],
+      99961.0
+     ],
+     [
+      "Archival Projects",
+      [
+       "89.003"
+      ],
+      142000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "National Digital Newspaper Program",
+      0.102,
+      "text"
+     ],
+     [
+      "National Digital Newspaper Program",
+      0.1,
+      "text"
+     ],
+     [
+      "IIJA Bureau of Land Management Wyoming Youth and Conservation Corps.",
+      0.095,
+      "text"
+     ],
+     [
+      "Digital Projects for the Public",
+      0.089,
+      "text"
+     ],
+     [
+      "Digital Projects for the Public",
+      0.089,
+      "text"
+     ],
+     [
+      "2024 National Urban and Community Forestry Challenge Cost Share Grant Program",
+      0.074,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 17,
+    "surfaced": 51,
+    "recommended": 22,
+    "recall": 0.7647058823529411,
+    "recall_recommended": 0.47058823529411764,
+    "precision_lower_bound": 0.2549019607843137,
+    "precision_recommended": 0.36363636363636365,
+    "base_rate": 0.010191846522781775,
+    "new_program_positives": 6,
+    "new_program_recall": 0.8333333333333334,
+    "n_missed": 4,
+    "missed_examples": [
+     [
+      "LWCF Administrative Grant Award - FY24",
+      [
+       "15.916"
+      ],
+      8679930.0
+     ],
+     [
+      "FY2024 Historic Preservation Fund- African American Civil Rights- History Grants",
+      [
+       "15.966"
+      ],
+      75000.0
+     ],
+     [
+      "Archival Projects",
+      [
+       "89.003"
+      ],
+      141264.0
+     ],
+     [
+      "CAPACITY BUILDIING FOR HISTORICALLY BLACK COLLEGES AND UNIVERSITIES (HBCU) ARCHIVES",
+      [
+       "89.003"
+      ],
+      141264.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "National Digital Newspaper Program",
+      0.102,
+      "text"
+     ],
+     [
+      "National Digital Newspaper Program",
+      0.102,
+      "text"
+     ],
+     [
+      "Digital Projects for the Public",
+      0.089,
+      "text"
+     ],
+     [
+      "Cultural Resources Management Services",
+      0.063,
+      "text"
+     ],
+     [
+      "Institutes for Higher Education Faculty and K-12 Educators",
+      0.063,
+      "text"
+     ],
+     [
+      "Southwest Border Resource Protection Program",
+      0.063,
+      "text"
+     ]
+    ]
+   }
+  },
+  "DOT": {
+   "tune": {
+    "pool": 2908,
+    "positives": 19,
+    "surfaced": 20,
+    "recommended": 18,
+    "recall": 0.5263157894736842,
+    "recall_recommended": 0.5263157894736842,
+    "precision_lower_bound": 0.5,
+    "precision_recommended": 0.5555555555555556,
+    "base_rate": 0.006533700137551582,
+    "new_program_positives": 6,
+    "new_program_recall": 0.0,
+    "n_missed": 9,
+    "missed_examples": [
+     [
+      "FY 2022 Competitive Funding Opportunity: Passenger Ferry Grant Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY 2022 Competitive Funding Opportunity: Ferry Service for Rural Communities Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY 2022 Competitive Funding Opportunity: Electric or Low-Emitting Ferry Pilot Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY 2023 Competitive Funding Opportunity: Areas of Persistent Poverty Program",
+      [
+       "20.505"
+      ],
+      4312934.0
+     ],
+     [
+      "FY 2023 Competitive Funding Opportunity: Passenger Ferry Grant Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY 2023 Competitive Funding Opportunity: Ferry Service for Rural Communities Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "FY 2023 Transit Standards Development Program",
+      0.127,
+      "text"
+     ],
+     [
+      "FY 2022 High Priority Program \u2013 Innovative Technology Deployment (HP-ITD)",
+      0.068,
+      "text"
+     ],
+     [
+      "FY23 High Priority Program \u2013 Innovative Technology Deployment (HP-ITD)",
+      0.067,
+      "text"
+     ],
+     [
+      "FY 2022 Competitive Funding Opportunity: All Stations Accessibility Program",
+      0.057,
+      "text"
+     ],
+     [
+      "FY 2024 Competitive Funding Opportunity: All Stations Accessibility Program",
+      0.057,
+      "text"
+     ],
+     [
+      "FY 2022 Hazardous Materials Emergency Preparedness (HMEP) Grants (States and Territories only)",
+      0.032,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 13,
+    "surfaced": 16,
+    "recommended": 12,
+    "recall": 0.46153846153846156,
+    "recall_recommended": 0.38461538461538464,
+    "precision_lower_bound": 0.375,
+    "precision_recommended": 0.4166666666666667,
+    "base_rate": 0.0077937649880095924,
+    "new_program_positives": 6,
+    "new_program_recall": 0.0,
+    "n_missed": 7,
+    "missed_examples": [
+     [
+      "FY22-CRISI Congressional Directed - White River Junction Station Platform Improvement",
+      [
+       "20.325"
+      ],
+      34898895.0
+     ],
+     [
+      "Innovative Finance and Asset Concessions Grant Program",
+      [
+       "20.945"
+      ],
+      750000.0
+     ],
+     [
+      "FY 2024 Competitive Funding Opportunity: Ferry Service for Rural Communities Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY 2024 Competitive Funding Opportunity: Passenger Ferry Grant Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "FY 2024 Competitive Funding Opportunity: Electric or Low-Emitting Ferry Pilot Program",
+      [
+       "20.532"
+      ],
+      1345241.0
+     ],
+     [
+      "Charging and Fueling Infrastructure (CFI) Discretionary Grant Program ROUND 2",
+      [
+       "20.205"
+      ],
+      1000000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "FY 2025 HMEP Grant Program States and Territories",
+      0.065,
+      "text"
+     ],
+     [
+      "FY2025 High Priority Program \u2013 Innovative Technology Deployment (HP-ITD)",
+      0.05,
+      "text"
+     ],
+     [
+      "FY21-24 Restoration and Enhancement Grant Program",
+      0.034,
+      "text"
+     ],
+     [
+      "FY 2024 PIPELINE EMERGENCY RESPONSE GRANT (PERG)",
+      0.032,
+      "text"
+     ],
+     [
+      "FY 2025 PIPELINE EMERGENCY RESPONSE GRANT (PERG)",
+      0.032,
+      "text"
+     ],
+     [
+      "FY 2025 Bus Safety and Accessibility Research Competitive Program",
+      0.021,
+      "history"
+     ]
+    ]
+   }
+  },
+  "DPI": {
+   "tune": {
+    "pool": 2908,
+    "positives": 12,
+    "surfaced": 39,
+    "recommended": 25,
+    "recall": 0.75,
+    "recall_recommended": 0.75,
+    "precision_lower_bound": 0.23076923076923078,
+    "precision_recommended": 0.36,
+    "base_rate": 0.0041265474552957355,
+    "new_program_positives": 3,
+    "new_program_recall": 0.0,
+    "n_missed": 3,
+    "missed_examples": [
+     [
+      "Office of Elementary and Secondary Education (OESE): Innovation and Early Learning Programs: Education Innovation and Research (EIR) Program\u2014Expansion Grants Assistance Listing Number (ALN) 84.411A",
+      [
+       "84.411"
+      ],
+      7868972.0
+     ],
+     [
+      "Office of Elementary and Secondary Education (OESE): Innovation and Early Learning Programs: Education Innovation and Research (EIR) Program\u2014Mid-Phase Grants Assistance Listing Number (ALN) 84.411B",
+      [
+       "84.411"
+      ],
+      7868972.0
+     ],
+     [
+      "Office of Elementary and Secondary Education (OESE): Innovation and Early Learning Programs: Education Innovation and Research (EIR) Program\u2014Early-Phase Grants Assistance Listing Number (ALN) 84.411C",
+      [
+       "84.411"
+      ],
+      7868972.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "School-Based Interventions to Promote Equity and Improve Health, Academic Achievement, and Well-Being of Students",
+      0.11,
+      "history"
+     ],
+     [
+      "IES-NCER: Lead of a Career and Technical Education (CTE) Network under the fiscal year (FY) 2023 Research Networks Focused on Critical Problems of Education Policy and Practice Grant Program, Assistance Listing Number (ALN) 84.305N-2",
+      0.078,
+      "text"
+     ],
+     [
+      "Office of Elementary and Secondary Education (OESE): School Choice & Improvement Programs (SCIP): Full-Service Community Schools (FSCS) Program, Assistance Listing Number 84.215J",
+      0.066,
+      "text"
+     ],
+     [
+      "Head Start/Early Head Start Recipient -- Communities in the state of North Carolina",
+      0.064,
+      "history"
+     ],
+     [
+      "BJA FY 23 Preventing School Violence: BJA's STOP School Violence Program",
+      0.062,
+      "both"
+     ],
+     [
+      "Institute of Education Sciences (IES): National Center for Education Research (NCER): Research Networks Focused on Critical Problems of Education Policy and Practice Assistance Listing Number (ALN) 84.305N-1",
+      0.059,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 2,
+    "surfaced": 40,
+    "recommended": 25,
+    "recall": 1.0,
+    "recall_recommended": 1.0,
+    "precision_lower_bound": 0.05,
+    "precision_recommended": 0.08,
+    "base_rate": 0.001199040767386091,
+    "new_program_positives": 0,
+    "new_program_recall": null,
+    "n_missed": 0,
+    "missed_examples": [],
+    "false_alarm_examples": [
+     [
+      "Improving Adolescent Health and Well-Being Through School-Based Surveillance",
+      0.071,
+      "history"
+     ],
+     [
+      "Humanities Research Centers on Artificial Intelligence",
+      0.07,
+      "text"
+     ],
+     [
+      "Humanities Research Centers on Artificial Intelligence",
+      0.069,
+      "text"
+     ],
+     [
+      "BJA FY24 STOP School Violence Program Competitive Solicitation",
+      0.066,
+      "both"
+     ],
+     [
+      "OJJDP FY24 Enhancing School Capacity To Address Youth Violence",
+      0.064,
+      "both"
+     ],
+     [
+      "OJJDP FY24 Opioid Affected Youth Initiative",
+      0.062,
+      "text"
+     ]
+    ]
+   }
+  },
+  "NCEM": {
+   "tune": {
+    "pool": 2908,
+    "positives": 43,
+    "surfaced": 127,
+    "recommended": 79,
+    "recall": 0.9534883720930233,
+    "recall_recommended": 0.9534883720930233,
+    "precision_lower_bound": 0.3228346456692913,
+    "precision_recommended": 0.5189873417721519,
+    "base_rate": 0.014786795048143054,
+    "new_program_positives": 11,
+    "new_program_recall": 0.9090909090909091,
+    "n_missed": 2,
+    "missed_examples": [
+     [
+      "Fiscal Year (FY) 2023 Nonprofit Security Grant Program (NSGP)",
+      [
+       "97.008"
+      ],
+      2469500.0
+     ],
+     [
+      "Fiscal Year (FY) 2023 State and Local Cybersecurity Grant Program",
+      [
+       "97.137"
+      ],
+      8189359.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 5",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 6",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 8",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 10",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program- Region 3",
+      0.087,
+      "text"
+     ],
+     [
+      "Fiscal Year (FY) 2022 Emergency Operations Center (EOC) Grant Program - Region 1",
+      0.087,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 9,
+    "surfaced": 22,
+    "recommended": 10,
+    "recall": 0.6666666666666666,
+    "recall_recommended": 0.5555555555555556,
+    "precision_lower_bound": 0.2727272727272727,
+    "precision_recommended": 0.5,
+    "base_rate": 0.00539568345323741,
+    "new_program_positives": 5,
+    "new_program_recall": 0.4,
+    "n_missed": 3,
+    "missed_examples": [
+     [
+      "Fiscal Year 2024 Targeted Violence and Terrorism Prevention Grant Program",
+      [
+       "97.132"
+      ],
+      900000.0
+     ],
+     [
+      "Fiscal Year 2024 State and Local Cybersecurity Grant Program",
+      [
+       "97.137"
+      ],
+      8189359.0
+     ],
+     [
+      "Fiscal Year 2025 Next Generation Warning System Grant Program",
+      [
+       "97.138"
+      ],
+      8000000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "FY 2024 PIPELINE EMERGENCY RESPONSE GRANT (PERG)",
+      0.067,
+      "text"
+     ],
+     [
+      "FY 2025 PIPELINE EMERGENCY RESPONSE GRANT (PERG)",
+      0.067,
+      "text"
+     ],
+     [
+      "FY24 IIJA/IRA Bureau of Land Management Headquarters (HQ) Rangeland Resource Management",
+      0.066,
+      "text"
+     ],
+     [
+      "FY 24 IRA Bureau of Land Management Headquarters (HQ) Aquatic Resource Management",
+      0.062,
+      "text"
+     ],
+     [
+      "IIJA/IRA Bureau of Land Management National Operations Center (NOC) Wildlife Resource Management",
+      0.059,
+      "text"
+     ],
+     [
+      "IIJA/IRA Bureau of Land Management UTAH Aquatic Resource Management",
+      0.056,
+      "text"
+     ]
+    ]
+   }
+  },
+  "WRC": {
+   "tune": {
+    "pool": 2908,
+    "positives": 57,
+    "surfaced": 115,
+    "recommended": 57,
+    "recall": 0.8421052631578947,
+    "recall_recommended": 0.7719298245614035,
+    "precision_lower_bound": 0.41739130434782606,
+    "precision_recommended": 0.7719298245614035,
+    "base_rate": 0.019601100412654747,
+    "new_program_positives": 6,
+    "new_program_recall": 0.6666666666666666,
+    "n_missed": 9,
+    "missed_examples": [
+     [
+      "2022 State and Interstate Aquatic Nuisance Species Management Plan Grant Program",
+      [
+       "15.608"
+      ],
+      225000.0
+     ],
+     [
+      "FY23 Bluefin Tuna Research Program",
+      [
+       "11.472"
+      ],
+      337057.0
+     ],
+     [
+      "2023 Bycatch Reduction Engineering Program",
+      [
+       "11.472"
+      ],
+      337057.0
+     ],
+     [
+      "Cetacean Research in the Pacific Islands - 2023",
+      [
+       "11.472"
+      ],
+      337057.0
+     ],
+     [
+      "2023 State and Interstate Aquatic Nuisance Species Management Plan Grant Program",
+      [
+       "15.608"
+      ],
+      225000.0
+     ],
+     [
+      "F23AS00126 FY23 Candidate Species Conservation Fund",
+      [
+       "15.660"
+      ],
+      60000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "F23AS00032 - 2023 Coastal Program",
+      0.141,
+      "text"
+     ],
+     [
+      "F24AS00022 - Coastal Program - FY24",
+      0.134,
+      "text"
+     ],
+     [
+      "Partners for Fish and Wildlife FY23",
+      0.127,
+      "both"
+     ],
+     [
+      "F22AS00420 - FY 22 Great Lakes Restoration Initiative \u2013 Joint Venture Habitat Restoration and Protection",
+      0.127,
+      "text"
+     ],
+     [
+      "Partners for Fish and Wildlife FY24",
+      0.121,
+      "both"
+     ],
+     [
+      "Fish and Wildlife Coordination Act Program Fiscal Year 2023",
+      0.109,
+      "text"
+     ]
+    ]
+   },
+   "test": {
+    "pool": 1668,
+    "positives": 8,
+    "surfaced": 42,
+    "recommended": 24,
+    "recall": 0.75,
+    "recall_recommended": 0.75,
+    "precision_lower_bound": 0.14285714285714285,
+    "precision_recommended": 0.25,
+    "base_rate": 0.004796163069544364,
+    "new_program_positives": 1,
+    "new_program_recall": 0.0,
+    "n_missed": 2,
+    "missed_examples": [
+     [
+      "F24AS00256 2024 State and Interstate Aquatic Nuisance Species Management Plan Grant Program",
+      [
+       "15.608"
+      ],
+      225000.0
+     ],
+     [
+      "F24AS00365 Wisconsin Headwaters to Coast Initiative",
+      [
+       "15.654"
+      ],
+      6000000.0
+     ]
+    ],
+    "false_alarm_examples": [
+     [
+      "F25AS00188 Coastal Program FY25",
+      0.154,
+      "text"
+     ],
+     [
+      "F25AS00105: Great Lakes Fish and Wildlife Restoration Act FY 2025",
+      0.11,
+      "text"
+     ],
+     [
+      "F26AS00006 2026 Multistate Conservation Grant Program Announcement",
+      0.106,
+      "text"
+     ],
+     [
+      "FY25 Bureau of Land Management Wildlife Resource Management Program- Bureau wide",
+      0.104,
+      "text"
+     ],
+     [
+      "F25AS00007 Multistate Conservation Grant Program Announcement",
+      0.102,
+      "text"
+     ],
+     [
+      "F26AS00005_FY 2026_National Coastal Wetlands Conservation Grant Program_Notice of Funding Opportunity",
+      0.1,
+      "both"
+     ]
+    ]
+   }
+  }
+ },
+ "coverage_test": {
+  "COMMERCE": {
+   "wins": 3,
+   "caught": 1,
+   "recall": 0.3333333333333333,
+   "first_time_wins": 2,
+   "first_time_recall": 0.0
+  },
+  "DACS": {
+   "wins": 19,
+   "caught": 10,
+   "recall": 0.5263157894736842,
+   "first_time_wins": 0,
+   "first_time_recall": null
+  },
+  "DEQ": {
+   "wins": 11,
+   "caught": 6,
+   "recall": 0.5454545454545454,
+   "first_time_wins": 4,
+   "first_time_recall": 0.0
+  },
+  "DHHS": {
+   "wins": 21,
+   "caught": 17,
+   "recall": 0.8095238095238095,
+   "first_time_wins": 2,
+   "first_time_recall": 0.5
+  },
+  "DNCR": {
+   "wins": 17,
+   "caught": 13,
+   "recall": 0.7647058823529411,
+   "first_time_wins": 6,
+   "first_time_recall": 0.8333333333333334
+  },
+  "DOT": {
+   "wins": 13,
+   "caught": 6,
+   "recall": 0.46153846153846156,
+   "first_time_wins": 6,
+   "first_time_recall": 0.0
+  },
+  "DPI": {
+   "wins": 2,
+   "caught": 2,
+   "recall": 1.0,
+   "first_time_wins": 0,
+   "first_time_recall": null
+  },
+  "NCEM": {
+   "wins": 9,
+   "caught": 6,
+   "recall": 0.6666666666666666,
+   "first_time_wins": 5,
+   "first_time_recall": 0.4
+  },
+  "WRC": {
+   "wins": 8,
+   "caught": 6,
+   "recall": 0.75,
+   "first_time_wins": 1,
+   "first_time_recall": 0.0
+  }
+ },
+ "strict_exact_opportunity": {
+  "DACS": {
+   "confirmed_in_pool": 7,
+   "surfaced": 6
+  },
+  "DEQ": {
+   "confirmed_in_pool": 17,
+   "surfaced": 15
+  },
+  "NCEM": {
+   "confirmed_in_pool": 12,
+   "surfaced": 10
+  },
+  "DHHS": {
+   "confirmed_in_pool": 4,
+   "surfaced": 3
+  },
+  "DOT": {
+   "confirmed_in_pool": 3,
+   "surfaced": 2
+  },
+  "DPI": {
+   "confirmed_in_pool": 0,
+   "surfaced": 0
+  },
+  "COMMERCE": {
+   "confirmed_in_pool": 2,
+   "surfaced": 2
+  },
+  "DNCR": {
+   "confirmed_in_pool": 2,
+   "surfaced": 1
+  },
+  "WRC": {
+   "confirmed_in_pool": 13,
+   "surfaced": 11
+  }
+ }
+}
