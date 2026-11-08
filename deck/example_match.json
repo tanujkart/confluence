@@ -1,0 +1,39 @@
+{
+ "alerts": {
+  "count": 9,
+  "within_14": 8,
+  "example": "closes in 7 days; nobody on the team has claimed it"
+ },
+ "agencies": 9,
+ "title": "Specialty Crop Multi-State Grant Program 2026",
+ "status": "Confirm rules",
+ "days_left": 26,
+ "line": "Fits the DACS plan (Priority Question 5, p.21); up to $1M, match required, closes in 26 days. Confirm: needs partners in multiple states; eligibility text missing from the source.",
+ "criteria": [
+  {
+   "name": "Eligible",
+   "status": "ok",
+   "short": "State governments listed"
+  },
+  {
+   "name": "Fits a priority",
+   "status": "ok",
+   "short": "Priority Question 5, p.21"
+  },
+  {
+   "name": "Low barriers",
+   "status": "watch",
+   "short": "Match + multi-state partners"
+  },
+  {
+   "name": "Workable deadline",
+   "status": "ok",
+   "short": "26 days left"
+  },
+  {
+   "name": "Worth the money",
+   "status": "ok",
+   "short": "Up to $1M"
+  }
+ ]
+}
